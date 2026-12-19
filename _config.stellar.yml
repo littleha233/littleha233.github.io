@@ -8,6 +8,10 @@ menubar:
       icon: default:documents
       title: 博客
       url: /
+    - id: reading
+      icon: default:category
+      title: 阅读索引
+      url: /reading/
     - id: archive
       icon: default:calendar
       title: 归档
@@ -18,13 +22,15 @@ menubar:
       url: /about/
 site_tree:
   home:
-    leftbar: welcome, recent
-    rightbar: null
+    leftbar: welcome
+    rightbar: sections
   index_blog:
-    leftbar: welcome, recent
-    rightbar: null
+    nav_tabs:
+      阅读索引: /reading/
+    leftbar: welcome
+    rightbar: sections
   post:
-    leftbar: recent
+    leftbar: books
     rightbar: toc
   page:
     leftbar: welcome

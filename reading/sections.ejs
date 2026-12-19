@@ -1,0 +1,9 @@
+<% const { sections, total } = reading_index(); %>
+<nav class="reading-sections" aria-label="按分类阅读">
+  <h2>文章分类 <small><%= total %> 篇</small></h2>
+  <% for (const section of sections) { %>
+    <a href="<%= url_for(section.path || 'reading/#singles') %>" <% if (page.base === section.path && section.path) { %>aria-current="page"<% } %>>
+      <%= section.name %><small><%= section.total %></small>
+    </a>
+  <% } %>
+</nav>

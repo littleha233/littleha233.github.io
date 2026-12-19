@@ -1,0 +1,17 @@
+<% const current = page.layout === 'post' && reading_index().membership.get(page.slug);
+if (!current) { %>
+  <%- partial('stellar-next') %>
+<% } else {
+  const { book, index } = current;
+  const prev = book.entries[index - 1]?.post, next = book.entries[index + 1]?.post;
+%>
+<nav class="series-next" aria-label="系列阅读">
+  <a href="<%= url_for(book.path) %>"><%= book.name %> · 系列目录</a>
+  <% if (prev && !page.content.includes('href="' + url_for(prev.path) + '"')) { %>
+    <a rel="prev" href="<%= url_for(prev.path) %>"><small>← 上一篇</small><%= prev.title %></a>
+  <% } %>
+  <% if (next && !page.content.includes('href="' + url_for(next.path) + '"')) { %>
+    <a rel="next" href="<%= url_for(next.path) %>"><small>下一篇 →</small><%= next.title %></a>
+  <% } %>
+</nav>
+<% } %>

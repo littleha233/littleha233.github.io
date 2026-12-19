@@ -1,0 +1,31 @@
+
+<% if (is_home_first_page()) {
+  const { books, singles } = reading_index();
+  const icons = {
+    wallet: 'M19 8V4L5 6a2 2 0 0 0 0 4h16v10H5a2 2 0 0 1-2-2V8 M21 13h-5v4h5',
+    quantum: 'M12 12h.01 M4 4c4-4 20 12 16 16S0 8 4 4 M20 4C16 0 0 16 4 20S24 8 20 4',
+    pqc: 'M12 2l8 3v6q0 7-8 11-8-4-8-11V5z M9 12l2 2 4-5',
+    'luna-hsm': 'M5 5h14v14H5z M9 9h6v6H9z M9 2v3m6-3v3M9 19v3m6-3v3M2 9h3m-3 6h3m14-6h3m-3 6h3',
+    aandds: 'M12 3l10 5-10 5L2 8z M2 12l10 5 10-5 M2 16l10 5 10-5',
+    notes: 'M5 3h10l4 4v14H5z M14 3v5h5 M9 12h6m-6 4h4'
+  };
+%>
+<section class="shelf" aria-label="系列阅读">
+  <header><h2>系列阅读</h2><a href="<%= url_for('/reading/') %>">全部索引 <span aria-hidden="true">→</span></a></header>
+  <div class="shelf-grid">
+    <% for (const book of [...books, ...(singles ? [{id: 'notes', name: '单篇笔记', path: 'reading/#singles'}] : [])]) { %>
+      <a class="shelf-book" href="<%= url_for(book.path) %>" data-book="<%= book.id %>">
+        <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="<%= icons[book.id] || icons.notes %>"/></svg>
+        <span><strong><%= book.name %></strong><small><%= book.entries?.length ?? singles %> 篇</small></span>
+      </a>
+    <% } %>
+  </div>
+</section>
+<% } else if (page.category || page.tag) {
+  const books = new Set(page.posts.toArray().map(post => reading_index().membership.get(post.slug)?.book).filter(Boolean));
+  if (books.size) { %>
+    <nav class="book-links" aria-label="本页系列目录">
+      <% for (const book of books) { %><a href="<%= url_for(book.path) %>"><%= book.name %> · 目录 →</a><% } %>
+    </nav>
+  <% }
+} %>

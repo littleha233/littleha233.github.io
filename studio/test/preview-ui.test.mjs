@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import fs from "node:fs";
 import vm from "node:vm";
 
-test("preview lifecycle releases hidden frames, handles timeout, and invalidates stale publication", async () => {
+async function previewContext() {
   const elements = new Map(),
     timers = new Map();
   let nextTimer = 0;
@@ -68,6 +68,11 @@ test("preview lifecycle releases hidden frames, handles timeout, and invalidates
     context,
   );
   await new Promise((resolve) => setImmediate(resolve));
+  return { context, get, timers };
+}
+
+test("preview lifecycle releases hidden frames, handles timeout, and invalidates stale publication", async () => {
+  const { context, get, timers } = await previewContext();
   vm.runInContext(
     'state.prepared={key:"test",url:"http://localhost/preview",display:{pages:12}}; loadPreview()',
     context,
@@ -92,4 +97,32 @@ test("preview lifecycle releases hidden frames, handles timeout, and invalidates
     1,
     "storage quota must not prevent scheduled disk save",
   );
+});
+
+test("预览自动保存空缺分类，再次预览保留手动分类", async () => {
+  const { context, get } = await previewContext();
+  let requests = 0;
+  const saved = [];
+  context.fetch = async (url, options) => {
+    const data = JSON.parse(options.body);
+    if (url === "/api/suggest") {
+      requests++;
+      return { ok: true, json: () => ({ categories: ["量子计算"] }) };
+    }
+    if (url === "/api/save") {
+      saved.push(data.categories);
+      return { ok: true, json: () => data };
+    }
+    assert.equal(url, "/api/prepare");
+    return { ok: true, json: () => ({
+      files: [], warnings: [], display: { autoLoad: false }, summary: "成功",
+    }) };
+  };
+  get("title").value = "量子计算11：新课";
+  await vm.runInContext('state.current={id:"draft"}; prepare()', context);
+  assert.equal(get("categories").value, "量子计算");
+  get("categories").value = "个人研究";
+  await vm.runInContext("changed(); prepare()", context);
+  assert.equal(requests, 1);
+  assert.deepEqual(saved, [["量子计算"], ["个人研究"]]);
 });
