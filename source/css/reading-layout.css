@@ -4,12 +4,8 @@
 
 /* Match Stellar's desktop breakpoint; smaller screens keep its drawers. */
 @media screen and (min-width: 1181px) {
-  /* Keep index/archive navigation as wide as content-page navigation. */
-  .l_body > .l_left {
-    width: 248px;
-  }
-
-  .l_body.reading-layout {
+  /* Use the same grid on list and content pages before the controls load. */
+  .l_body {
     box-sizing: border-box;
     width: 100%;
     max-width: 1920px;
@@ -19,21 +15,21 @@
     align-items: start;
   }
 
-  .reading-layout > .l_left,
-  .reading-layout > .l_right {
+  .l_body > .l_left,
+  .l_body > .l_right {
     width: 100%;
     min-width: 0;
     margin: 0;
     top: 24px;
   }
 
-  .reading-layout > .l_main {
+  .l_body > .l_main {
     min-width: 0;
     width: 100%;
     padding-top: 0;
   }
 
-  .reading-layout > .float-panel {
+  .l_body > .float-panel {
     grid-column: 1 / -1;
   }
 
