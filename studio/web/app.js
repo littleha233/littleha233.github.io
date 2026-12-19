@@ -392,6 +392,14 @@ $("preview").addEventListener("error", () => {
 });
 bind("reloadPreview", loadPreview);
 async function prepare() {
+  let autoCategory = "";
+  if (!split($("categories").value).length) {
+    const { title, body } = read();
+    const suggestion = await api("suggest", { title, body });
+    autoCategory = suggestion.categories[0];
+    $("categories").value = autoCategory;
+    changed();
+  }
   await save();
   invalidate();
   showMode(false);
@@ -415,6 +423,7 @@ async function prepare() {
     : "内容检查通过。敏感信息仍需你人工复核。";
   $("releaseMarkdown").textContent = p.after;
   message(
+    (autoCategory ? "已自动归入「" + autoCategory + "」，可返回编辑修改。" : "") +
     "检查通过：" + p.summary + "。请查看主题预览，下方确认后才能公开发布。",
   );
 }
@@ -594,10 +603,11 @@ bind("suggest", async () => {
     state.suggestion.description;
 });
 bind("applySuggest", () => {
-  for (const f of ["categories", "tags"])
-    $(f).value = [
-      ...new Set([...split($(f).value), ...state.suggestion[f]]),
-    ].join(", ");
+  if (!split($("categories").value).length)
+    $("categories").value = state.suggestion.categories.join(", ");
+  $("tags").value = [
+    ...new Set([...split($("tags").value), ...state.suggestion.tags]),
+  ].join(", ");
   if (!$("description").value.trim())
     $("description").value = state.suggestion.description;
   changed();

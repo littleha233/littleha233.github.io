@@ -199,9 +199,10 @@ export function formatMarkdown(body) {
   );
 }
 const topics = [
-  ["生活随记", ["生活", "旅行", "随笔", "日常", "摄影", "散步", "美食"]],
+  ["生活感悟", ["生活", "旅行", "随笔", "日常", "摄影", "散步", "美食"]],
   ["阅读与思考", ["读书", "阅读", "书评", "思考", "哲学", "认知", "心理"]],
-  ["学习记录", ["学习", "课程", "笔记", "英语", "数学", "练习"]],
+  ["量子计算", ["量子计算", "量子算法", "量子电路", "量子比特", "qubit"]],
+  ["数学", ["数学", "线性代数", "欧拉函数", "微积分", "概率论", "数论"]],
   [
     "区块链研究",
     [
@@ -216,7 +217,7 @@ const topics = [
   ],
   [
     "密码学与安全",
-    ["密码学", "加密", "签名", "eddsa", "mpc", "安全", "零知识", "zkp", "密钥"],
+    ["密码学", "加密", "签名", "eddsa", "mpc", "安全", "零知识", "zkp", "密钥", "HSM", "ML-KEM", "后量子"],
   ],
   [
     "工程实践",
@@ -283,8 +284,10 @@ export function suggest(doc, taxonomy = { categories: [], tags: [] }) {
     }))
     .filter((x) => x.score)
     .sort((a, b) => b.score - a.score);
+  const series = /^(?:量子计算|后量子密码学|Luna HSM|现代密码学与钱包安全|AandDS 密码学精选)/i.exec(doc.title);
   const categories = [
     ...new Set([
+      ...(series ? [series[0] === "量子计算" ? "量子计算" : "密码学与安全"] : []),
       ...ranked.map((x) => x.name),
       ...taxonomy.categories.filter((x) => score(text, x) > 0),
     ]),

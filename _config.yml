@@ -43,6 +43,13 @@ prismjs:
   enable: false
 theme: stellar
 per_page: 10
+# Sort complete lists before pagination. Archives and feeds retain their date order.
+index_generator:
+  order_by: readingRank
+category_generator:
+  order_by: readingRank
+tag_generator:
+  order_by: readingRank
 pagination_dir: page
 skip_render:
   - files/**

@@ -1,0 +1,51 @@
+<%- partial('_partial/main/navbar/nav_tabs_blog') %>
+<% const { sections, total, books, singles } = reading_index(); const book = page.book; %>
+<div class="reading-index">
+  <% if (book) { %>
+    <a class="reading-back" href="<%= url_for('/reading/') %>">← 阅读索引</a>
+    <header><h1><%= book.name %></h1><small><%= book.entries.length %> 篇</small></header>
+    <% if (book.chapters?.size) { %>
+      <nav class="reading-jump" aria-label="跳转到章节">
+        <% for (const [number, title] of book.chapters) { %>
+          <a href="#chapter-<%= number %>"><%= number %> · <%= title %></a>
+        <% } %>
+      </nav>
+    <% } %>
+    <ol class="reading-list">
+      <% for (const { post, order, chapter } of book.entries) { %>
+        <li>
+          <% if (chapter) { %>
+            <h2 id="chapter-<%= order[0] %>">第 <%= order[0] %> 章　<%= chapter %></h2>
+          <% } %>
+          <a href="<%= url_for(post.path) %>">
+            <span class="lesson-no"><%= order[0] === 0 ? '导读' : order[1] ? order.join('.') : String(order[0]).padStart(2, '0') %></span>
+            <span><%= post.title.replace(/^(?:量子计算\d+：|(?:后量子密码学|Luna HSM) \d+｜)/, '') %></span>
+          </a>
+        </li>
+      <% } %>
+    </ol>
+  <% } else { %>
+    <header><h1>阅读索引</h1><small><%= sections.length %> 个分类 · <%= total %> 篇</small></header>
+    <nav class="reading-jump" aria-label="索引分区">
+      <a href="#books">系列阅读 · <%= books.length %></a>
+      <a href="#singles">单篇笔记 · <%= singles %></a>
+    </nav>
+    <% for (const type of ['books', 'singles']) { %>
+      <section id="<%= type %>">
+        <h2><%= type === 'books' ? '系列阅读' : '单篇笔记' %></h2>
+        <% for (const section of sections) {
+          const items = type === 'books' ? [...section.series] : section.singles;
+          if (!items.length) continue; %>
+          <div class="reading-list">
+            <h3><% if (section.path) { %><a href="<%= url_for(section.path) %>"><%= section.name %> ↗</a><% } else { %><%= section.name %><% } %></h3>
+            <% for (const item of items) { %>
+              <a href="<%= url_for(item.path) %>"><span><%= item.title || item.name %></span>
+                <small><%= type === 'books' ? item.entries.length + ' 篇 →' : date(item.date, 'YYYY-MM-DD') %></small>
+              </a>
+            <% } %>
+          </div>
+        <% } %>
+      </section>
+    <% } %>
+  <% } %>
+</div>

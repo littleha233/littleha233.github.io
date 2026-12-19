@@ -5,11 +5,8 @@ welcome:
     记录工作中的实践，也留下研究时的思考。
 
     钱包工程 · 区块链 · 系统与安全
-recent:
-  layout: recent
-  title: 最近记录
-  rss: /index.xml
-  limit: 6
+sections:
+  layout: sections
 toc:
   layout: toc
   list_number: false
