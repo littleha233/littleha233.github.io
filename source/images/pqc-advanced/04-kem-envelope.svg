@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 886" width="720" height="886" role="img" aria-labelledby="title desc">
+<title id="title">一次封装如何保护一条记录</title><desc id="desc">协调器验证公钥，审批设备解封装，两端派生记录密钥。</desc>
+<style>
+text{font-family:"Noto Sans CJK SC","PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+.bg{fill:#f1f5f7}.ink{fill:#102d41}.muted{fill:#415f70}.card{fill:#ffffff}.teal{fill:#006c64}.blue{fill:#355cad}.amber{fill:#a0481c}.lite{fill:#d7eee9}.ice{fill:#e0e8fc}.warn{fill:#ffead9}.ln{stroke:#668695}.sep{fill:#c1d1d7}
+@media(prefers-color-scheme:dark){.bg{fill:#0f1b29}.ink{fill:#eff8ff}.muted{fill:#bbd0da}.card{fill:#1c2f41}.teal{fill:#72dfcd}.blue{fill:#9dbaff}.amber{fill:#ffc198}.lite{fill:#143e42}.ice{fill:#243a60}.warn{fill:#4a3028}.ln{stroke:#96bcc6}.sep{fill:#415a73}}
+</style>
+<rect x="0" y="0" width="720" height="886" rx="20" class="bg"/>
+<rect x="34" y="31" width="8" height="22" rx="2" class="teal"/>
+<text class="teal" x="55" y="51" font-size="20" font-weight="700" text-anchor="start">PQC  /  04     KEM  ENVELOPE</text>
+<text class="ink" x="32" y="105" font-size="34" font-weight="700" text-anchor="start">一次封装如何保护一条记录</text>
+<rect x="32" y="138" width="312" height="98" rx="12" class="lite"/>
+<text class="ink" x="188.0" y="178" font-size="24" font-weight="700" text-anchor="middle">协调器</text>
+<text class="muted" x="188.0" y="215" font-size="21" font-weight="550" text-anchor="middle">核对设备身份与代际</text>
+<rect x="376" y="138" width="312" height="98" rx="12" class="ice"/>
+<text class="ink" x="532.0" y="178" font-size="24" font-weight="700" text-anchor="middle">审批设备</text>
+<text class="muted" x="532.0" y="215" font-size="21" font-weight="550" text-anchor="middle">持有解封装私钥</text>
+<path d="M535 247 H185 l10 -7 m-10 7 l10 7" stroke-width="3" fill="none" class="ln" stroke-linecap="round" stroke-linejoin="round"/>
+<text class="muted" x="360" y="286" font-size="22" font-weight="550" text-anchor="middle">已认证的封装公钥 · 1,184 B</text>
+<rect x="32" y="316" width="312" height="98" rx="12" class="card"/>
+<text class="ink" x="188.0" y="356" font-size="24" font-weight="700" text-anchor="middle">执行封装</text>
+<text class="muted" x="188.0" y="393" font-size="21" font-weight="550" text-anchor="middle">本地保留共享秘密</text>
+<rect x="376" y="316" width="312" height="98" rx="12" class="card"/>
+<text class="ink" x="532.0" y="356" font-size="24" font-weight="700" text-anchor="middle">执行解封装</text>
+<text class="muted" x="532.0" y="393" font-size="21" font-weight="550" text-anchor="middle">本地得到候选秘密</text>
+<path d="M177 424 H537 l-10 -7 m10 7 l-10 7" stroke-width="3" fill="none" class="ln" stroke-linecap="round" stroke-linejoin="round"/>
+<text class="muted" x="360" y="463" font-size="22" font-weight="550" text-anchor="middle">KEM 密文 · 1,088 B</text>
+<path d="M177 602 H537 l-10 -7 m10 7 l-10 7" stroke-width="3" fill="none" class="ln" stroke-linecap="round" stroke-linejoin="round"/>
+<text class="muted" x="360" y="641" font-size="22" font-weight="550" text-anchor="middle">加密负载、nonce 和认证标签</text>
+<rect x="32" y="490" width="312" height="98" rx="12" class="lite"/>
+<text class="ink" x="188.0" y="530" font-size="24" font-weight="700" text-anchor="middle">派生发送密钥</text>
+<text class="muted" x="188.0" y="567" font-size="21" font-weight="550" text-anchor="middle">绑定角色与记录头</text>
+<rect x="376" y="490" width="312" height="98" rx="12" class="ice"/>
+<text class="ink" x="532.0" y="530" font-size="24" font-weight="700" text-anchor="middle">派生接收密钥</text>
+<text class="muted" x="532.0" y="567" font-size="21" font-weight="550" text-anchor="middle">重建相同上下文</text>
+<rect x="32" y="674" width="656" height="104" rx="12" class="card"/>
+<rect x="48" y="691" width="78" height="70" rx="12" class="warn"/>
+<text class="amber" x="87" y="735" font-size="24" font-weight="750" text-anchor="middle">接收</text>
+<text class="ink" x="144" y="716" font-size="26" font-weight="700" text-anchor="start">先通过认证，再执行策略</text>
+<text class="muted" x="144" y="754" font-size="21" font-weight="550" text-anchor="start">独立核对发布者、用途、版本与重放状态</text>
+<rect x="34" y="821" width="652" height="2" rx="1" class="sep"/>
+<text class="muted" x="34" y="862" font-size="21" font-weight="550" text-anchor="start">ML-KEM-768 示例 · 共享秘密不会随密文发给对端。</text>
+</svg>

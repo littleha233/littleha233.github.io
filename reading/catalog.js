@@ -5,6 +5,7 @@ const collections = [
   { id: 'wallet', name: '现代密码学与钱包安全', intro: 'cryptography-wallet-series', slug: /^crypto-(\d+)(?:-(\d+))?-/ },
   { id: 'quantum', name: '量子计算' },
   { id: 'pqc', name: '后量子密码学学习手册', prefix: '后量子密码学', intro: 'pqc-handbook', slug: /^pqc-(\d+)-/ },
+  { id: 'pqc-advanced', name: '后量子密码学进阶与钱包工程实战', prefix: '后量子密码学进阶', intro: 'pqc-advanced-guide', slug: /^pqc-advanced-(\d+)-/ },
   { id: 'luna-hsm', name: 'Luna HSM 实战指南', prefix: 'Luna HSM', intro: 'luna-hsm' },
   { id: 'aandds', name: 'AandDS 密码学精选', intro: 'aandds-crypto-selection', slug: /^aandds-(\d+)-/ },
 ];

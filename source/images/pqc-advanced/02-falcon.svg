@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 771" width="720" height="771" role="img" aria-labelledby="title desc">
+<title id="title">只传一半向量，如何验签</title><desc id="desc">提交版的消息映射与多项式重建在验签器内会合。</desc>
+<style>
+text{font-family:"Noto Sans CJK SC","PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+.bg{fill:#f1f5f7}.ink{fill:#102d41}.muted{fill:#415f70}.card{fill:#ffffff}.teal{fill:#006c64}.blue{fill:#355cad}.amber{fill:#a0481c}.lite{fill:#d7eee9}.ice{fill:#e0e8fc}.warn{fill:#ffead9}.ln{stroke:#668695}.sep{fill:#c1d1d7}
+@media(prefers-color-scheme:dark){.bg{fill:#0f1b29}.ink{fill:#eff8ff}.muted{fill:#bbd0da}.card{fill:#1c2f41}.teal{fill:#72dfcd}.blue{fill:#9dbaff}.amber{fill:#ffc198}.lite{fill:#143e42}.ice{fill:#243a60}.warn{fill:#4a3028}.ln{stroke:#96bcc6}.sep{fill:#415a73}}
+</style>
+<rect x="0" y="0" width="720" height="771" rx="20" class="bg"/>
+<rect x="34" y="31" width="8" height="22" rx="2" class="teal"/>
+<text class="teal" x="55" y="51" font-size="20" font-weight="700" text-anchor="start">PQC  /  02     FALCON</text>
+<text class="ink" x="32" y="105" font-size="34" font-weight="700" text-anchor="start">只传一半向量，如何验签</text>
+<rect x="32" y="138" width="312" height="98" rx="12" class="lite"/>
+<text class="ink" x="188.0" y="178" font-size="24" font-weight="700" text-anchor="middle">消息与随机串</text>
+<text class="muted" x="188.0" y="215" font-size="21" font-weight="550" text-anchor="middle">消息 M  /  随机串 40 B</text>
+<rect x="376" y="138" width="312" height="98" rx="12" class="ice"/>
+<text class="ink" x="532.0" y="178" font-size="24" font-weight="700" text-anchor="middle">压缩系数与公钥</text>
+<text class="muted" x="532.0" y="215" font-size="21" font-weight="550" text-anchor="middle">规范解码  /  取得公钥</text>
+<path d="M188 242v27l-7 -8m7 8l7 -8" stroke-width="3" fill="none" class="ln" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M532 242v27l-7 -8m7 8l7 -8" stroke-width="3" fill="none" class="ln" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="32" y="278" width="312" height="98" rx="12" class="card"/>
+<text class="ink" x="188.0" y="318" font-size="24" font-weight="700" text-anchor="middle">HashToPoint</text>
+<text class="muted" x="188.0" y="355" font-size="21" font-weight="550" text-anchor="middle">映射出目标多项式</text>
+<rect x="376" y="278" width="312" height="98" rx="12" class="card"/>
+<text class="ink" x="532.0" y="318" font-size="24" font-weight="700" text-anchor="middle">恢复第二个多项式</text>
+<text class="muted" x="532.0" y="355" font-size="21" font-weight="550" text-anchor="middle">计算它与公钥的乘积</text>
+<path d="M188 381 V402 H532 V381" stroke-width="3" fill="none" class="ln" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M360 402v27l-7 -8m7 8l7 -8" stroke-width="3" fill="none" class="ln" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="32" y="435" width="656" height="104" rx="12" class="card"/>
+<rect x="48" y="452" width="78" height="70" rx="12" class="lite"/>
+<text class="teal" x="87" y="496" font-size="24" font-weight="750" text-anchor="middle">01</text>
+<text class="ink" x="144" y="477" font-size="26" font-weight="700" text-anchor="start">重建第一个多项式</text>
+<text class="muted" x="144" y="515" font-size="21" font-weight="550" text-anchor="start">从目标相减，再取中心化的系数</text>
+<path d="M85 545v27l-7 -8m7 8l7 -8" stroke-width="3" fill="none" class="ln" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="32" y="578" width="656" height="104" rx="12" class="card"/>
+<rect x="48" y="595" width="78" height="70" rx="12" class="ice"/>
+<text class="blue" x="87" y="639" font-size="24" font-weight="750" text-anchor="middle">02</text>
+<text class="ink" x="144" y="620" font-size="26" font-weight="700" text-anchor="start">核对两个向量的平方和</text>
+<text class="muted" x="144" y="658" font-size="21" font-weight="550" text-anchor="start">编码合法且通过范数检查才接受</text>
+<rect x="34" y="706" width="652" height="2" rx="1" class="sep"/>
+<text class="muted" x="34" y="747" font-size="21" font-weight="550" text-anchor="start">依据 Falcon 提交版，不用于推定未来 FN-DSA 编码。</text>
+</svg>

@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 762" width="720" height="762" role="img" aria-labelledby="title desc">
+<title id="title">三档签名的单次耗时分布</title><desc id="desc">liboqs 三档 ML-DSA 签名散点。横轴为对数刻度，保留慢样本。</desc>
+<style>
+text{font-family:"Noto Sans CJK SC","PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+.bg{fill:#f1f5f7}.ink{fill:#102d41}.muted{fill:#415f70}.card{fill:#ffffff}.teal{fill:#006c64}.blue{fill:#355cad}.amber{fill:#a0481c}.lite{fill:#d7eee9}.ice{fill:#e0e8fc}.warn{fill:#ffead9}.ln{stroke:#668695}.sep{fill:#c1d1d7}
+@media(prefers-color-scheme:dark){.bg{fill:#0f1b29}.ink{fill:#eff8ff}.muted{fill:#bbd0da}.card{fill:#1c2f41}.teal{fill:#72dfcd}.blue{fill:#9dbaff}.amber{fill:#ffc198}.lite{fill:#143e42}.ice{fill:#243a60}.warn{fill:#4a3028}.ln{stroke:#96bcc6}.sep{fill:#415a73}}
+</style>
+<rect x="0" y="0" width="720" height="762" rx="20" class="bg"/>
+<rect x="34" y="31" width="8" height="22" rx="2" class="teal"/>
+<text class="teal" x="55" y="51" font-size="20" font-weight="700" text-anchor="start">PQC  /  07B     LATENCY</text>
+<text class="ink" x="32" y="105" font-size="34" font-weight="700" text-anchor="start">三档签名的单次耗时分布</text>
+<text class="ink" x="35" y="165" font-size="25" font-weight="700" text-anchor="start">ML-DSA-44</text>
+<text class="teal" x="681" y="165" font-size="22" font-weight="650" text-anchor="end">中位数 40.07 μs</text>
+<rect x="48" y="230" width="624" height="2" rx="1" class="sep"/>
+<circle cx="80.00" cy="211" r="5.5" class="teal" opacity=".8"/>
+<circle cx="80.60" cy="221" r="5.5" class="teal" opacity=".8"/>
+<circle cx="80.88" cy="231" r="5.5" class="teal" opacity=".8"/>
+<circle cx="81.42" cy="241" r="5.5" class="teal" opacity=".8"/>
+<circle cx="81.85" cy="251" r="5.5" class="teal" opacity=".8"/>
+<circle cx="90.14" cy="211" r="5.5" class="teal" opacity=".8"/>
+<circle cx="91.88" cy="221" r="5.5" class="teal" opacity=".8"/>
+<circle cx="117.27" cy="231" r="5.5" class="teal" opacity=".8"/>
+<circle cx="117.68" cy="241" r="5.5" class="teal" opacity=".8"/>
+<circle cx="124.03" cy="251" r="5.5" class="teal" opacity=".8"/>
+<circle cx="127.43" cy="211" r="5.5" class="teal" opacity=".8"/>
+<circle cx="130.39" cy="221" r="5.5" class="teal" opacity=".8"/>
+<circle cx="136.55" cy="231" r="5.5" class="teal" opacity=".8"/>
+<circle cx="138.59" cy="241" r="5.5" class="teal" opacity=".8"/>
+<circle cx="148.12" cy="251" r="5.5" class="teal" opacity=".8"/>
+<circle cx="152.25" cy="211" r="5.5" class="teal" opacity=".8"/>
+<circle cx="176.20" cy="221" r="5.5" class="teal" opacity=".8"/>
+<circle cx="181.41" cy="231" r="5.5" class="teal" opacity=".8"/>
+<circle cx="189.04" cy="241" r="5.5" class="teal" opacity=".8"/>
+<circle cx="191.41" cy="251" r="5.5" class="teal" opacity=".8"/>
+<circle cx="199.60" cy="211" r="5.5" class="teal" opacity=".8"/>
+<circle cx="204.95" cy="221" r="5.5" class="teal" opacity=".8"/>
+<circle cx="208.17" cy="231" r="5.5" class="teal" opacity=".8"/>
+<circle cx="229.93" cy="241" r="5.5" class="teal" opacity=".8"/>
+<circle cx="231.35" cy="251" r="5.5" class="teal" opacity=".8"/>
+<circle cx="254.97" cy="211" r="5.5" class="teal" opacity=".8"/>
+<circle cx="290.43" cy="221" r="5.5" class="teal" opacity=".8"/>
+<circle cx="303.41" cy="231" r="5.5" class="teal" opacity=".8"/>
+<circle cx="304.16" cy="241" r="5.5" class="teal" opacity=".8"/>
+<circle cx="342.55" cy="251" r="5.5" class="teal" opacity=".8"/>
+<circle cx="358.97" cy="211" r="5.5" class="teal" opacity=".8"/>
+<rect x="150" y="191" width="4" height="80" rx="1" class="teal"/>
+<text class="ink" x="35" y="311" font-size="25" font-weight="700" text-anchor="start">ML-DSA-65</text>
+<text class="blue" x="681" y="311" font-size="22" font-weight="650" text-anchor="end">中位数 83.96 μs</text>
+<rect x="48" y="376" width="624" height="2" rx="1" class="sep"/>
+<circle cx="144.00" cy="357" r="5.5" class="blue" opacity=".8"/>
+<circle cx="144.90" cy="367" r="5.5" class="blue" opacity=".8"/>
+<circle cx="149.36" cy="377" r="5.5" class="blue" opacity=".8"/>
+<circle cx="149.70" cy="387" r="5.5" class="blue" opacity=".8"/>
+<circle cx="180.84" cy="397" r="5.5" class="blue" opacity=".8"/>
+<circle cx="183.98" cy="357" r="5.5" class="blue" opacity=".8"/>
+<circle cx="185.43" cy="367" r="5.5" class="blue" opacity=".8"/>
+<circle cx="188.34" cy="377" r="5.5" class="blue" opacity=".8"/>
+<circle cx="207.90" cy="387" r="5.5" class="blue" opacity=".8"/>
+<circle cx="221.08" cy="397" r="5.5" class="blue" opacity=".8"/>
+<circle cx="221.19" cy="357" r="5.5" class="blue" opacity=".8"/>
+<circle cx="248.29" cy="367" r="5.5" class="blue" opacity=".8"/>
+<circle cx="249.62" cy="377" r="5.5" class="blue" opacity=".8"/>
+<circle cx="250.26" cy="387" r="5.5" class="blue" opacity=".8"/>
+<circle cx="262.52" cy="397" r="5.5" class="blue" opacity=".8"/>
+<circle cx="263.26" cy="357" r="5.5" class="blue" opacity=".8"/>
+<circle cx="267.19" cy="367" r="5.5" class="blue" opacity=".8"/>
+<circle cx="276.09" cy="377" r="5.5" class="blue" opacity=".8"/>
+<circle cx="284.77" cy="387" r="5.5" class="blue" opacity=".8"/>
+<circle cx="286.83" cy="397" r="5.5" class="blue" opacity=".8"/>
+<circle cx="293.66" cy="357" r="5.5" class="blue" opacity=".8"/>
+<circle cx="295.27" cy="367" r="5.5" class="blue" opacity=".8"/>
+<circle cx="313.78" cy="377" r="5.5" class="blue" opacity=".8"/>
+<circle cx="318.33" cy="387" r="5.5" class="blue" opacity=".8"/>
+<circle cx="333.59" cy="397" r="5.5" class="blue" opacity=".8"/>
+<circle cx="349.24" cy="357" r="5.5" class="blue" opacity=".8"/>
+<circle cx="350.14" cy="367" r="5.5" class="blue" opacity=".8"/>
+<circle cx="350.38" cy="377" r="5.5" class="blue" opacity=".8"/>
+<circle cx="350.95" cy="387" r="5.5" class="blue" opacity=".8"/>
+<circle cx="487.80" cy="397" r="5.5" class="blue" opacity=".8"/>
+<circle cx="651.91" cy="357" r="5.5" class="blue" opacity=".8"/>
+<rect x="261" y="337" width="4" height="80" rx="1" class="blue"/>
+<text class="ink" x="35" y="457" font-size="25" font-weight="700" text-anchor="start">ML-DSA-87</text>
+<text class="amber" x="681" y="457" font-size="22" font-weight="650" text-anchor="end">中位数 114.88 μs</text>
+<rect x="48" y="522" width="624" height="2" rx="1" class="sep"/>
+<circle cx="200.53" cy="503" r="5.5" class="amber" opacity=".8"/>
+<circle cx="200.74" cy="513" r="5.5" class="amber" opacity=".8"/>
+<circle cx="204.70" cy="523" r="5.5" class="amber" opacity=".8"/>
+<circle cx="206.86" cy="533" r="5.5" class="amber" opacity=".8"/>
+<circle cx="238.59" cy="543" r="5.5" class="amber" opacity=".8"/>
+<circle cx="239.35" cy="503" r="5.5" class="amber" opacity=".8"/>
+<circle cx="241.63" cy="513" r="5.5" class="amber" opacity=".8"/>
+<circle cx="267.20" cy="523" r="5.5" class="amber" opacity=".8"/>
+<circle cx="268.78" cy="533" r="5.5" class="amber" opacity=".8"/>
+<circle cx="281.52" cy="543" r="5.5" class="amber" opacity=".8"/>
+<circle cx="287.49" cy="503" r="5.5" class="amber" opacity=".8"/>
+<circle cx="289.86" cy="513" r="5.5" class="amber" opacity=".8"/>
+<circle cx="297.92" cy="523" r="5.5" class="amber" opacity=".8"/>
+<circle cx="306.27" cy="533" r="5.5" class="amber" opacity=".8"/>
+<circle cx="309.60" cy="543" r="5.5" class="amber" opacity=".8"/>
+<circle cx="310.29" cy="503" r="5.5" class="amber" opacity=".8"/>
+<circle cx="313.06" cy="513" r="5.5" class="amber" opacity=".8"/>
+<circle cx="313.26" cy="523" r="5.5" class="amber" opacity=".8"/>
+<circle cx="314.97" cy="533" r="5.5" class="amber" opacity=".8"/>
+<circle cx="320.85" cy="543" r="5.5" class="amber" opacity=".8"/>
+<circle cx="331.04" cy="503" r="5.5" class="amber" opacity=".8"/>
+<circle cx="332.34" cy="513" r="5.5" class="amber" opacity=".8"/>
+<circle cx="333.14" cy="523" r="5.5" class="amber" opacity=".8"/>
+<circle cx="335.14" cy="533" r="5.5" class="amber" opacity=".8"/>
+<circle cx="365.42" cy="543" r="5.5" class="amber" opacity=".8"/>
+<circle cx="379.14" cy="503" r="5.5" class="amber" opacity=".8"/>
+<circle cx="387.71" cy="513" r="5.5" class="amber" opacity=".8"/>
+<circle cx="394.91" cy="523" r="5.5" class="amber" opacity=".8"/>
+<circle cx="419.44" cy="533" r="5.5" class="amber" opacity=".8"/>
+<circle cx="421.11" cy="543" r="5.5" class="amber" opacity=".8"/>
+<circle cx="433.53" cy="503" r="5.5" class="amber" opacity=".8"/>
+<rect x="308" y="483" width="4" height="80" rx="1" class="amber"/>
+<path d="M48 585 v8" stroke-width="3" fill="none" class="ln" stroke-linecap="round" stroke-linejoin="round"/>
+<text class="muted" x="48" y="622" font-size="20" font-weight="550" text-anchor="middle">20</text>
+<path d="M152 585 v8" stroke-width="3" fill="none" class="ln" stroke-linecap="round" stroke-linejoin="round"/>
+<text class="muted" x="152" y="622" font-size="20" font-weight="550" text-anchor="middle">40</text>
+<path d="M256 585 v8" stroke-width="3" fill="none" class="ln" stroke-linecap="round" stroke-linejoin="round"/>
+<text class="muted" x="256" y="622" font-size="20" font-weight="550" text-anchor="middle">80</text>
+<path d="M360 585 v8" stroke-width="3" fill="none" class="ln" stroke-linecap="round" stroke-linejoin="round"/>
+<text class="muted" x="360" y="622" font-size="20" font-weight="550" text-anchor="middle">160</text>
+<path d="M464 585 v8" stroke-width="3" fill="none" class="ln" stroke-linecap="round" stroke-linejoin="round"/>
+<text class="muted" x="464" y="622" font-size="20" font-weight="550" text-anchor="middle">320</text>
+<path d="M568 585 v8" stroke-width="3" fill="none" class="ln" stroke-linecap="round" stroke-linejoin="round"/>
+<text class="muted" x="568" y="622" font-size="20" font-weight="550" text-anchor="middle">640</text>
+<path d="M672 585 v8" stroke-width="3" fill="none" class="ln" stroke-linecap="round" stroke-linejoin="round"/>
+<text class="muted" x="672" y="622" font-size="20" font-weight="550" text-anchor="middle">1280</text>
+<text class="ink" x="360" y="666" font-size="22" font-weight="550" text-anchor="middle">单次签名耗时（微秒 · 对数刻度）</text>
+<rect x="34" y="697" width="652" height="2" rx="1" class="sep"/>
+<text class="muted" x="34" y="738" font-size="21" font-weight="550" text-anchor="start">每点为一次实测，纵向错开便于阅读。竖线为中位数。</text>
+</svg>
