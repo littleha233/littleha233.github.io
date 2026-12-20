@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 754" width="720" height="754" role="img" aria-labelledby="title desc">
+<title id="title">先看计时边界，再读结果</title><desc id="desc">原生逐次计时与 Go 轮均值的区别。</desc>
+<style>
+text{font-family:"Noto Sans CJK SC","PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+.bg{fill:#f1f5f7}.ink{fill:#102d41}.muted{fill:#415f70}.card{fill:#ffffff}.teal{fill:#006c64}.blue{fill:#355cad}.amber{fill:#a0481c}.lite{fill:#d7eee9}.ice{fill:#e0e8fc}.warn{fill:#ffead9}.ln{stroke:#668695}.sep{fill:#c1d1d7}
+@media(prefers-color-scheme:dark){.bg{fill:#0f1b29}.ink{fill:#eff8ff}.muted{fill:#bbd0da}.card{fill:#1c2f41}.teal{fill:#72dfcd}.blue{fill:#9dbaff}.amber{fill:#ffc198}.lite{fill:#143e42}.ice{fill:#243a60}.warn{fill:#4a3028}.ln{stroke:#96bcc6}.sep{fill:#415a73}}
+</style>
+<rect x="0" y="0" width="720" height="754" rx="20" class="bg"/>
+<rect x="34" y="31" width="8" height="22" rx="2" class="teal"/>
+<text class="teal" x="55" y="51" font-size="20" font-weight="700" text-anchor="start">PQC  /  07     BENCH  DESIGN</text>
+<text class="ink" x="32" y="105" font-size="34" font-weight="700" text-anchor="start">先看计时边界，再读结果</text>
+<rect x="32" y="140" width="312" height="98" rx="12" class="lite"/>
+<text class="ink" x="188.0" y="180" font-size="24" font-weight="700" text-anchor="middle">liboqs 0.17.0</text>
+<text class="muted" x="188.0" y="217" font-size="21" font-weight="550" text-anchor="middle">每轮新建一把密钥</text>
+<rect x="376" y="140" width="312" height="98" rx="12" class="ice"/>
+<text class="ink" x="532.0" y="180" font-size="24" font-weight="700" text-anchor="middle">Go 1.27.5</text>
+<text class="muted" x="532.0" y="217" font-size="21" font-weight="550" text-anchor="middle">复用已加载的密钥</text>
+<path d="M188 246v27l-7 -8m7 8l7 -8" stroke-width="3" fill="none" class="ln" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M532 246v27l-7 -8m7 8l7 -8" stroke-width="3" fill="none" class="ln" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="32" y="281" width="312" height="98" rx="12" class="card"/>
+<text class="ink" x="188.0" y="321" font-size="24" font-weight="700" text-anchor="middle">3 轮预热</text>
+<text class="muted" x="188.0" y="358" font-size="21" font-weight="550" text-anchor="middle">随后 31 轮签名实验</text>
+<rect x="376" y="281" width="312" height="98" rx="12" class="card"/>
+<text class="ink" x="532.0" y="321" font-size="24" font-weight="700" text-anchor="middle">每轮目标 300 ms</text>
+<text class="muted" x="532.0" y="358" font-size="21" font-weight="550" text-anchor="middle">每个子基准 5 轮</text>
+<path d="M188 387v27l-7 -8m7 8l7 -8" stroke-width="3" fill="none" class="ln" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M532 387v27l-7 -8m7 8l7 -8" stroke-width="3" fill="none" class="ln" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="32" y="422" width="312" height="98" rx="12" class="card"/>
+<text class="ink" x="188.0" y="462" font-size="24" font-weight="700" text-anchor="middle">记录每次调用</text>
+<text class="muted" x="188.0" y="499" font-size="21" font-weight="550" text-anchor="middle">建钥、签名、验签分开</text>
+<rect x="376" y="422" width="312" height="98" rx="12" class="card"/>
+<text class="ink" x="532.0" y="462" font-size="24" font-weight="700" text-anchor="middle">记录每轮均值</text>
+<text class="muted" x="532.0" y="499" font-size="21" font-weight="550" text-anchor="middle">同时检查分配量</text>
+<path d="M188 528v27l-7 -8m7 8l7 -8" stroke-width="3" fill="none" class="ln" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M532 528v27l-7 -8m7 8l7 -8" stroke-width="3" fill="none" class="ln" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="32" y="563" width="312" height="98" rx="12" class="card"/>
+<text class="ink" x="188.0" y="603" font-size="24" font-weight="700" text-anchor="middle">31 个单次值的中位数</text>
+<text class="muted" x="188.0" y="640" font-size="21" font-weight="550" text-anchor="middle">第 16 个观测值</text>
+<rect x="376" y="563" width="312" height="98" rx="12" class="card"/>
+<text class="ink" x="532.0" y="603" font-size="24" font-weight="700" text-anchor="middle">5 个均值的中位数</text>
+<text class="muted" x="532.0" y="640" font-size="21" font-weight="550" text-anchor="middle">第 3 个轮均值</text>
+<rect x="34" y="689" width="652" height="2" rx="1" class="sep"/>
+<text class="muted" x="34" y="730" font-size="21" font-weight="550" text-anchor="start">签名样本 · 两组都没有测得生产服务的请求 P99。</text>
+</svg>

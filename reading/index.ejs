@@ -19,7 +19,7 @@
           <% } %>
           <a href="<%= url_for(post.path) %>">
             <span class="lesson-no"><%= order[0] === 0 ? '导读' : order[1] ? order.join('.') : String(order[0]).padStart(2, '0') %></span>
-            <span><%= post.title.replace(/^(?:量子计算\d+：|(?:后量子密码学|Luna HSM) \d+｜)/, '') %></span>
+            <span><%= post.title.replace(/^(?:量子计算\d+：|(?:后量子密码学(?:进阶)?|Luna HSM) \d+｜)/, '') %></span>
           </a>
         </li>
       <% } %>

@@ -38,6 +38,7 @@
   --ink: #3979eb;
 }
 .shelf-book[data-book="pqc"] { --ink: #8760cf; }
+.shelf-book[data-book="pqc-advanced"] { --ink: #605ad1; }
 .shelf-book[data-book="wallet"] { --ink: #117f88; }
 .shelf-book[data-book="quantum"] { --ink: #008ac6; }
 .shelf-book[data-book="aandds"] { --ink: #c47819; }
