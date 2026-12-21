@@ -1,7 +1,7 @@
 ---
 title: "后量子密码学进阶 07｜后量子密码算法性能基准测试"
 date: 2026-12-21 00:24:00
-updated: 2026-12-21 00:24:00
+updated: 2026-12-21 12:00:00
 slug: "pqc-advanced-07-benchmarks"
 description: "复算 13 种配置的 2,469 条原生记录和五轮 Go 基准，把测量结果转换为服务容量问题。"
 categories: ["密码学与安全"]
@@ -282,4 +282,4 @@ for name in ("ML-DSA-44", "ML-DSA-65", "ML-DSA-87"):
 
 ---
 
-[上一篇 · 06 XMSS、LMS、SLH-DSA 的应用与状态管理](/posts/pqc-advanced-06-hash-signatures/) · [返回总目录](/posts/pqc-advanced-guide/) · [下一篇 · 08 后量子钱包的整体架构设计（规划，见第二部分）](/posts/pqc-advanced-guide/#第二部分-钱包与密钥管理)
+[上一篇 · 06 XMSS、LMS、SLH-DSA 的应用与状态管理](/posts/pqc-advanced-06-hash-signatures/) · [返回总目录](/posts/pqc-advanced-guide/) · [下一篇 · 08 后量子钱包的整体架构设计](/posts/pqc-advanced-08-wallet-architecture/)

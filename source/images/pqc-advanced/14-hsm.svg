@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 800" width="720" height="800" role="img" aria-labelledby="title desc"><title id="title">从逻辑密钥定位到设备证据</title><desc id="desc">客户端按模板和参数查找对象，再用挑战验证可用性并演练恢复。</desc><style>
+text{font-family:"Noto Sans CJK SC","PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+.bg{fill:#f1f5f7}.ink{fill:#102d41}.muted{fill:#415f70}.card{fill:#ffffff}.teal{fill:#006c64}.blue{fill:#355cad}.amber{fill:#a0481c}.lite{fill:#d7eee9}.ice{fill:#e0e8fc}.warn{fill:#ffead9}.ln{stroke:#668695}.sep{fill:#c1d1d7}
+@media(prefers-color-scheme:dark){.bg{fill:#0f1b29}.ink{fill:#eff8ff}.muted{fill:#bbd0da}.card{fill:#1c2f41}.teal{fill:#72dfcd}.blue{fill:#9dbaff}.amber{fill:#ffc198}.lite{fill:#143e42}.ice{fill:#243a60}.warn{fill:#4a3028}.ln{stroke:#96bcc6}.sep{fill:#415a73}}
+</style>
+<defs><marker id="arr" viewBox="0 0 10 10" markerWidth="5" markerHeight="5" refX="9" refY="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 Z" class="muted"/></marker></defs>
+<rect x="0" y="0" width="720" height="800" rx="20" class="bg"/>
+<rect x="34" y="32" width="8" height="22" rx="2" class="teal"/>
+<text class="teal" x="56" y="51" font-size="21" font-weight="720" text-anchor="start">PQC  /  14     PKCS #11</text>
+<text class="ink" x="32" y="105" font-size="34" font-weight="720" text-anchor="start">从逻辑密钥定位到设备证据</text>
+<rect x="32" y="139" width="656" height="100" rx="14" class="card"/>
+<text class="ink" x="360.0" y="179" font-size="27" font-weight="700" text-anchor="middle">应用按用途选择逻辑密钥</text>
+<text class="ink" x="360.0" y="217" font-size="23" font-weight="520" text-anchor="middle">账户、代际、套件、公钥指纹</text>
+<path d="M360 239 L360 270" fill="none" stroke-width="3" class="ln" marker-end="url(#arr)"/>
+<rect x="32" y="270" width="656" height="100" rx="14" class="ice"/>
+<text class="blue" x="360.0" y="310" font-size="27" font-weight="700" text-anchor="middle">运行时客户端与分区</text>
+<text class="ink" x="360.0" y="348" font-size="23" font-weight="520" text-anchor="middle">核对接口、机制、参数集与当前角色</text>
+<path d="M360 370 L360 390" fill="none" stroke-width="3" class="ln" />
+<path d="M190 390 L530 390" fill="none" stroke-width="3" class="ln" />
+<path d="M190 390 L190 416" fill="none" stroke-width="3" class="ln" marker-end="url(#arr)"/>
+<path d="M530 390 L530 416" fill="none" stroke-width="3" class="ln" marker-end="url(#arr)"/>
+<rect x="32" y="416" width="316" height="100" rx="14" class="lite"/>
+<text class="teal" x="190.0" y="456" font-size="27" font-weight="700" text-anchor="middle">主设备</text>
+<text class="ink" x="190.0" y="494" font-size="23" font-weight="520" text-anchor="middle">会话内重新定位</text>
+<rect x="372" y="416" width="316" height="100" rx="14" class="ice"/>
+<text class="blue" x="530.0" y="456" font-size="27" font-weight="700" text-anchor="middle">灾备设备</text>
+<text class="ink" x="530.0" y="494" font-size="23" font-weight="520" text-anchor="middle">恢复后独立查找</text>
+<path d="M190 516 L190 536" fill="none" stroke-width="3" class="ln" />
+<path d="M530 516 L530 536" fill="none" stroke-width="3" class="ln" />
+<path d="M190 536 L530 536" fill="none" stroke-width="3" class="ln" />
+<path d="M360 536 L360 562" fill="none" stroke-width="3" class="ln" marker-end="url(#arr)"/>
+<rect x="32" y="562" width="656" height="100" rx="14" class="lite"/>
+<text class="teal" x="360.0" y="602" font-size="27" font-weight="700" text-anchor="middle">两端各签一份新的挑战</text>
+<text class="ink" x="360.0" y="640" font-size="23" font-weight="520" text-anchor="middle">同一登记公钥、同一模式、独立验签</text>
+<text class="amber" x="360" y="698" font-size="22" font-weight="650" text-anchor="middle">备份命令结束后还要逐对象核对</text>
+<rect x="32" y="718" width="656" height="2" rx="0" class="sep"/>
+<text class="muted" x="360" y="766" font-size="22" font-weight="540" text-anchor="middle">设备验收设计图，随包程序只模拟接口调用</text>
+</svg>

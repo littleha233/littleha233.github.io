@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 772" width="720" height="772" role="img" aria-labelledby="title desc"><title id="title">一张实验地址的字节布局</title><desc id="desc">42 字节主体与四字节校验组成 46 字节，规范编码后共 78 个字符。</desc><style>
+text{font-family:"Noto Sans CJK SC","PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+.bg{fill:#f1f5f7}.ink{fill:#102d41}.muted{fill:#415f70}.card{fill:#ffffff}.teal{fill:#006c64}.blue{fill:#355cad}.amber{fill:#a0481c}.lite{fill:#d7eee9}.ice{fill:#e0e8fc}.warn{fill:#ffead9}.ln{stroke:#668695}.sep{fill:#c1d1d7}
+@media(prefers-color-scheme:dark){.bg{fill:#0f1b29}.ink{fill:#eff8ff}.muted{fill:#bbd0da}.card{fill:#1c2f41}.teal{fill:#72dfcd}.blue{fill:#9dbaff}.amber{fill:#ffc198}.lite{fill:#143e42}.ice{fill:#243a60}.warn{fill:#4a3028}.ln{stroke:#96bcc6}.sep{fill:#415a73}}
+</style>
+<defs><marker id="arr" viewBox="0 0 10 10" markerWidth="5" markerHeight="5" refX="9" refY="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 Z" class="muted"/></marker></defs>
+<rect x="0" y="0" width="720" height="772" rx="20" class="bg"/>
+<rect x="34" y="32" width="8" height="22" rx="2" class="teal"/>
+<text class="teal" x="56" y="51" font-size="21" font-weight="720" text-anchor="start">PQC  /  10     ENCODING</text>
+<text class="ink" x="32" y="105" font-size="34" font-weight="720" text-anchor="start">一张实验地址的字节布局</text>
+<rect x="32" y="142" width="656" height="224" rx="14" class="card"/>
+<text class="ink" x="55" y="185" font-size="26" font-weight="700" text-anchor="start">主体 42 B 与校验 4 B</text>
+<rect x="56" y="212" width="132" height="46" rx="1" class="blue"/>
+<rect x="188" y="212" width="424" height="46" rx="1" class="teal"/>
+<rect x="612" y="212" width="52" height="46" rx="1" class="amber"/>
+<text class="blue" x="121" y="301" font-size="24" font-weight="680" text-anchor="middle">头部</text>
+<text class="muted" x="121" y="334" font-size="22" font-weight="520" text-anchor="middle">10 B</text>
+<text class="teal" x="400" y="301" font-size="24" font-weight="680" text-anchor="middle">公钥承诺</text>
+<text class="muted" x="400" y="334" font-size="22" font-weight="520" text-anchor="middle">32 B</text>
+<text class="amber" x="620" y="301" font-size="24" font-weight="680" text-anchor="middle">校验</text>
+<text class="muted" x="620" y="334" font-size="22" font-weight="520" text-anchor="middle">4 B</text>
+<path d="M360 366 L360 401" fill="none" stroke-width="3" class="ln" marker-end="url(#arr)"/>
+<rect x="32" y="401" width="656" height="100" rx="14" class="lite"/>
+<text class="teal" x="360.0" y="441" font-size="27" font-weight="700" text-anchor="middle">二进制 · 46 B</text>
+<text class="ink" x="360.0" y="479" font-size="23" font-weight="520" text-anchor="middle">无填充 Base32 得到 74 个字符</text>
+<path d="M360 501 L360 532" fill="none" stroke-width="3" class="ln" marker-end="url(#arr)"/>
+<rect x="32" y="532" width="656" height="100" rx="14" class="ice"/>
+<text class="blue" x="360.0" y="572" font-size="27" font-weight="700" text-anchor="middle">文本 · 78 个字符</text>
+<text class="ink" x="360.0" y="610" font-size="23" font-weight="520" text-anchor="middle">前缀 lab1 加规范编码，严格检查字母表</text>
+<text class="amber" x="360" y="667" font-size="23" font-weight="650" text-anchor="middle">另查网络、套件、目标类型与完整公钥</text>
+<rect x="32" y="690" width="656" height="2" rx="0" class="sep"/>
+<text class="muted" x="360" y="738" font-size="22" font-weight="540" text-anchor="middle">仅供本地教学，不能作为公链收款地址</text>
+</svg>

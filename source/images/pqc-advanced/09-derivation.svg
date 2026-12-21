@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 810" width="720" height="810" role="img" aria-labelledby="title desc"><title id="title">从根秘密到可分配公钥</title><desc id="desc">两个分支以版本和用途分离，线上只能分配离线批准的对象。</desc><style>
+text{font-family:"Noto Sans CJK SC","PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+.bg{fill:#f1f5f7}.ink{fill:#102d41}.muted{fill:#415f70}.card{fill:#ffffff}.teal{fill:#006c64}.blue{fill:#355cad}.amber{fill:#a0481c}.lite{fill:#d7eee9}.ice{fill:#e0e8fc}.warn{fill:#ffead9}.ln{stroke:#668695}.sep{fill:#c1d1d7}
+@media(prefers-color-scheme:dark){.bg{fill:#0f1b29}.ink{fill:#eff8ff}.muted{fill:#bbd0da}.card{fill:#1c2f41}.teal{fill:#72dfcd}.blue{fill:#9dbaff}.amber{fill:#ffc198}.lite{fill:#143e42}.ice{fill:#243a60}.warn{fill:#4a3028}.ln{stroke:#96bcc6}.sep{fill:#415a73}}
+</style>
+<defs><marker id="arr" viewBox="0 0 10 10" markerWidth="5" markerHeight="5" refX="9" refY="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 Z" class="muted"/></marker></defs>
+<rect x="0" y="0" width="720" height="810" rx="20" class="bg"/>
+<rect x="34" y="32" width="8" height="22" rx="2" class="teal"/>
+<text class="teal" x="56" y="51" font-size="21" font-weight="720" text-anchor="start">PQC  /  09     DERIVATION</text>
+<text class="ink" x="32" y="105" font-size="34" font-weight="720" text-anchor="start">从根秘密到可分配公钥</text>
+<rect x="32" y="140" width="656" height="100" rx="14" class="card"/>
+<text class="ink" x="360.0" y="180" font-size="27" font-weight="700" text-anchor="middle">离线端持有随机根 · 64 B</text>
+<text class="ink" x="360.0" y="218" font-size="23" font-weight="520" text-anchor="middle">Go 实验独立生成，不接入真实助记词</text>
+<path d="M360 240 L360 271" fill="none" stroke-width="3" class="ln" marker-end="url(#arr)"/>
+<rect x="32" y="271" width="656" height="100" rx="14" class="ice"/>
+<text class="blue" x="360.0" y="311" font-size="27" font-weight="700" text-anchor="middle">HKDF-SHA-512</text>
+<text class="ink" x="360.0" y="349" font-size="23" font-weight="520" text-anchor="middle">固定标签和 19 B 路径一起区分用途</text>
+<path d="M360 371 L360 391" fill="none" stroke-width="3" class="ln" />
+<path d="M190 391 L530 391" fill="none" stroke-width="3" class="ln" />
+<path d="M190 391 L190 417" fill="none" stroke-width="3" class="ln" marker-end="url(#arr)"/>
+<path d="M530 391 L530 417" fill="none" stroke-width="3" class="ln" marker-end="url(#arr)"/>
+<rect x="32" y="417" width="316" height="100" rx="14" class="lite"/>
+<text class="teal" x="190.0" y="457" font-size="27" font-weight="700" text-anchor="middle">签名分支 · 32 B</text>
+<text class="ink" x="190.0" y="495" font-size="23" font-weight="520" text-anchor="middle">ML-DSA-44 种子</text>
+<rect x="372" y="417" width="316" height="100" rx="14" class="ice"/>
+<text class="blue" x="530.0" y="457" font-size="27" font-weight="700" text-anchor="middle">通信分支 · 64 B</text>
+<text class="ink" x="530.0" y="495" font-size="23" font-weight="520" text-anchor="middle">ML-KEM-768 种子</text>
+<path d="M190 517 L190 566" fill="none" stroke-width="3" class="ln" marker-end="url(#arr)"/>
+<path d="M530 517 L530 566" fill="none" stroke-width="3" class="ln" marker-end="url(#arr)"/>
+<rect x="32" y="566" width="316" height="100" rx="14" class="lite"/>
+<text class="teal" x="190.0" y="606" font-size="27" font-weight="700" text-anchor="middle">验证公钥</text>
+<text class="ink" x="190.0" y="644" font-size="23" font-weight="520" text-anchor="middle">1,312 B</text>
+<rect x="372" y="566" width="316" height="100" rx="14" class="ice"/>
+<text class="blue" x="530.0" y="606" font-size="27" font-weight="700" text-anchor="middle">封装公钥</text>
+<text class="ink" x="530.0" y="644" font-size="23" font-weight="520" text-anchor="middle">1,184 B</text>
+<text class="muted" x="360" y="704" font-size="22" font-weight="520" text-anchor="middle">上线时只交付经认证的公开清单</text>
+<rect x="32" y="728" width="656" height="2" rx="0" class="sep"/>
+<text class="muted" x="360" y="776" font-size="22" font-weight="540" text-anchor="middle">示例从根逐项派生，不提供扩展公钥派生能力</text>
+</svg>
