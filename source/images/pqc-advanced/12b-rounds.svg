@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 811" width="720" height="811" role="img" aria-labelledby="title desc"><title id="title">一次尝试需要交换多少字节</title><desc id="desc">三轮数组长度合计，与最终标准签名比较。各档按相同比例绘制。</desc><style>
+text{font-family:"Noto Sans CJK SC","PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+.bg{fill:#f1f5f7}.ink{fill:#102d41}.muted{fill:#415f70}.card{fill:#ffffff}.teal{fill:#006c64}.blue{fill:#355cad}.amber{fill:#a0481c}.lite{fill:#d7eee9}.ice{fill:#e0e8fc}.warn{fill:#ffead9}.ln{stroke:#668695}.sep{fill:#c1d1d7}
+@media(prefers-color-scheme:dark){.bg{fill:#0f1b29}.ink{fill:#eff8ff}.muted{fill:#bbd0da}.card{fill:#1c2f41}.teal{fill:#72dfcd}.blue{fill:#9dbaff}.amber{fill:#ffc198}.lite{fill:#143e42}.ice{fill:#243a60}.warn{fill:#4a3028}.ln{stroke:#96bcc6}.sep{fill:#415a73}}
+</style>
+<defs><marker id="arr" viewBox="0 0 10 10" markerWidth="5" markerHeight="5" refX="9" refY="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 Z" class="muted"/></marker></defs>
+<rect x="0" y="0" width="720" height="811" rx="20" class="bg"/>
+<rect x="34" y="32" width="8" height="22" rx="2" class="teal"/>
+<text class="teal" x="56" y="51" font-size="21" font-weight="720" text-anchor="start">PQC  /  12     MEASUREMENTS</text>
+<text class="ink" x="32" y="105" font-size="34" font-weight="720" text-anchor="start">一次尝试需要交换多少字节</text>
+<rect x="32" y="144" width="656" height="151" rx="14" class="card"/>
+<text class="ink" x="55" y="183" font-size="25" font-weight="720" text-anchor="start">ML-DSA-44</text>
+<rect x="55" y="203" width="454" height="25" rx="3" class="bg"/>
+<rect x="55" y="203" width="172.56900539707016" height="25" rx="3" class="blue"/>
+<text class="blue" x="661" y="225" font-size="24" font-weight="620" text-anchor="end">31,552 B</text>
+<rect x="55" y="246" width="454" height="25" rx="3" class="bg"/>
+<rect x="55" y="246" width="13.235832690824981" height="25" rx="3" class="teal"/>
+<text class="teal" x="661" y="268" font-size="24" font-weight="620" text-anchor="end">2,420 B</text>
+<rect x="32" y="310" width="656" height="151" rx="14" class="card"/>
+<text class="ink" x="55" y="349" font-size="25" font-weight="720" text-anchor="start">ML-DSA-65</text>
+<rect x="55" y="369" width="454" height="25" rx="3" class="bg"/>
+<rect x="55" y="369" width="416.89591364687743" height="25" rx="3" class="blue"/>
+<text class="blue" x="661" y="391" font-size="24" font-weight="620" text-anchor="end">76,224 B</text>
+<rect x="55" y="412" width="454" height="25" rx="3" class="bg"/>
+<rect x="55" y="412" width="18.09808693138011" height="25" rx="3" class="teal"/>
+<text class="teal" x="661" y="434" font-size="24" font-weight="620" text-anchor="end">3,309 B</text>
+<rect x="32" y="476" width="656" height="151" rx="14" class="card"/>
+<text class="ink" x="55" y="515" font-size="25" font-weight="720" text-anchor="start">ML-DSA-87</text>
+<rect x="55" y="535" width="454" height="25" rx="3" class="bg"/>
+<rect x="55" y="535" width="454.0" height="25" rx="3" class="blue"/>
+<text class="blue" x="661" y="557" font-size="24" font-weight="620" text-anchor="end">83,008 B</text>
+<rect x="55" y="578" width="454" height="25" rx="3" class="bg"/>
+<rect x="55" y="578" width="25.3066933307633" height="25" rx="3" class="teal"/>
+<text class="teal" x="661" y="600" font-size="24" font-weight="620" text-anchor="end">4,627 B</text>
+<rect x="50" y="677" width="24" height="19" rx="3" class="blue"/>
+<text class="ink" x="85" y="695" font-size="22" font-weight="600" text-anchor="start">两人三轮输出合计</text>
+<rect x="408" y="677" width="24" height="19" rx="3" class="teal"/>
+<text class="ink" x="443" y="695" font-size="22" font-weight="600" text-anchor="start">最终签名</text>
+<rect x="32" y="729" width="656" height="2" rx="0" class="sep"/>
+<text class="muted" x="360" y="777" font-size="22" font-weight="540" text-anchor="middle">只统计本地数组，不含网络转发、封套和重试</text>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 795" width="720" height="795" role="img" aria-labelledby="title desc"><title id="title">一次离线审批的两次跨端传输</title><desc id="desc">请求方保留原始意图，离线签署后返回带会话值的签名。</desc><style>
+text{font-family:"Noto Sans CJK SC","PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+.bg{fill:#f1f5f7}.ink{fill:#102d41}.muted{fill:#415f70}.card{fill:#ffffff}.teal{fill:#006c64}.blue{fill:#355cad}.amber{fill:#a0481c}.lite{fill:#d7eee9}.ice{fill:#e0e8fc}.warn{fill:#ffead9}.ln{stroke:#668695}.sep{fill:#c1d1d7}
+@media(prefers-color-scheme:dark){.bg{fill:#0f1b29}.ink{fill:#eff8ff}.muted{fill:#bbd0da}.card{fill:#1c2f41}.teal{fill:#72dfcd}.blue{fill:#9dbaff}.amber{fill:#ffc198}.lite{fill:#143e42}.ice{fill:#243a60}.warn{fill:#4a3028}.ln{stroke:#96bcc6}.sep{fill:#415a73}}
+</style>
+<defs><marker id="arr" viewBox="0 0 10 10" markerWidth="5" markerHeight="5" refX="9" refY="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 Z" class="muted"/></marker></defs>
+<rect x="0" y="0" width="720" height="795" rx="20" class="bg"/>
+<rect x="34" y="32" width="8" height="22" rx="2" class="teal"/>
+<text class="teal" x="56" y="51" font-size="21" font-weight="720" text-anchor="start">PQC  /  15     OFFLINE</text>
+<text class="ink" x="32" y="105" font-size="34" font-weight="720" text-anchor="start">一次离线审批的两次跨端传输</text>
+<rect x="32" y="138" width="316" height="100" rx="14" class="lite"/>
+<text class="teal" x="190.0" y="178" font-size="27" font-weight="700" text-anchor="middle">在线端</text>
+<text class="ink" x="190.0" y="216" font-size="23" font-weight="520" text-anchor="middle">保存原始请求</text>
+<rect x="372" y="138" width="316" height="100" rx="14" class="ice"/>
+<text class="blue" x="530.0" y="178" font-size="27" font-weight="700" text-anchor="middle">离线端</text>
+<text class="ink" x="530.0" y="216" font-size="23" font-weight="520" text-anchor="middle">持有登记私钥</text>
+<path d="M190 238 L190 583" fill="none" stroke-width="3" class="ln"  stroke-dasharray="6 7"/>
+<path d="M530 238 L530 583" fill="none" stroke-width="3" class="ln"  stroke-dasharray="6 7"/>
+<text class="blue" x="360" y="286" font-size="24" font-weight="720" text-anchor="middle">请求 · 213 B · 1 帧</text>
+<path d="M190 306 L530 306" fill="none" stroke-width="3" class="ln" marker-end="url(#arr)"/>
+<rect x="328" y="340" width="350" height="104" rx="14" class="lite"/>
+<text class="teal" x="503" y="381" font-size="24" font-weight="700" text-anchor="middle">本地解析与独立核对</text>
+<text class="ink" x="503" y="419" font-size="23" font-weight="520" text-anchor="middle">确认后签原始意图</text>
+<text class="blue" x="360" y="500" font-size="24" font-weight="700" text-anchor="middle">回执 · 3,341 B · 9 帧</text>
+<path d="M530 522 L190 522" fill="none" stroke-width="3" class="ln" marker-end="url(#arr)"/>
+<rect x="32" y="580" width="656" height="100" rx="14" class="card"/>
+<text class="ink" x="360.0" y="620" font-size="27" font-weight="700" text-anchor="middle">按原请求验签并消费序号</text>
+<text class="ink" x="360.0" y="658" font-size="23" font-weight="520" text-anchor="middle">收到重复回执时，返回既有结果或拒绝</text>
+<rect x="32" y="713" width="656" height="2" rx="0" class="sep"/>
+<text class="muted" x="360" y="761" font-size="22" font-weight="540" text-anchor="middle">可信显示须另行验收，本次仅实测图像往返</text>
+</svg>

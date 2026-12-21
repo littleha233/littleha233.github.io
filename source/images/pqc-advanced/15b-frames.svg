@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 781" width="720" height="781" role="img" aria-labelledby="title desc"><title id="title">九张码怎样装下签名回执</title><desc id="desc">八张满帧和一张尾帧共 3863 字节，帧头每张 58 字节。</desc><style>
+text{font-family:"Noto Sans CJK SC","PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+.bg{fill:#f1f5f7}.ink{fill:#102d41}.muted{fill:#415f70}.card{fill:#ffffff}.teal{fill:#006c64}.blue{fill:#355cad}.amber{fill:#a0481c}.lite{fill:#d7eee9}.ice{fill:#e0e8fc}.warn{fill:#ffead9}.ln{stroke:#668695}.sep{fill:#c1d1d7}
+@media(prefers-color-scheme:dark){.bg{fill:#0f1b29}.ink{fill:#eff8ff}.muted{fill:#bbd0da}.card{fill:#1c2f41}.teal{fill:#72dfcd}.blue{fill:#9dbaff}.amber{fill:#ffc198}.lite{fill:#143e42}.ice{fill:#243a60}.warn{fill:#4a3028}.ln{stroke:#96bcc6}.sep{fill:#415a73}}
+</style>
+<defs><marker id="arr" viewBox="0 0 10 10" markerWidth="5" markerHeight="5" refX="9" refY="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 Z" class="muted"/></marker></defs>
+<rect x="0" y="0" width="720" height="781" rx="20" class="bg"/>
+<rect x="34" y="32" width="8" height="22" rx="2" class="teal"/>
+<text class="teal" x="56" y="51" font-size="21" font-weight="720" text-anchor="start">PQC  /  15     FRAME BUDGET</text>
+<text class="ink" x="32" y="105" font-size="34" font-weight="720" text-anchor="start">九张码怎样装下签名回执</text>
+<rect x="32" y="137" width="656" height="100" rx="14" class="card"/>
+<text class="ink" x="360.0" y="177" font-size="27" font-weight="700" text-anchor="middle">32 B 会话值与 3,309 B 签名</text>
+<text class="ink" x="360.0" y="215" font-size="23" font-weight="520" text-anchor="middle">完整回执 3,341 B，每片净载荷最多 400 B</text>
+<path d="M360 237 L360 270" fill="none" stroke-width="3" class="ln" marker-end="url(#arr)"/>
+<rect x="32" y="270" width="210" height="91" rx="14" class="card"/>
+<text class="muted" x="47" y="306" font-size="20" font-weight="600" text-anchor="start">01</text>
+<text class="ink" x="225" y="306" font-size="23" font-weight="690" text-anchor="end">458 B</text>
+<rect x="47" y="325" width="180" height="18" rx="2" class="bg"/>
+<rect x="47" y="325" width="23" height="18" rx="2" class="blue"/>
+<rect x="70" y="325" width="157" height="18" rx="2" class="teal"/>
+<rect x="255" y="270" width="210" height="91" rx="14" class="card"/>
+<text class="muted" x="270" y="306" font-size="20" font-weight="600" text-anchor="start">02</text>
+<text class="ink" x="448" y="306" font-size="23" font-weight="690" text-anchor="end">458 B</text>
+<rect x="270" y="325" width="180" height="18" rx="2" class="bg"/>
+<rect x="270" y="325" width="23" height="18" rx="2" class="blue"/>
+<rect x="293" y="325" width="157" height="18" rx="2" class="teal"/>
+<rect x="478" y="270" width="210" height="91" rx="14" class="card"/>
+<text class="muted" x="493" y="306" font-size="20" font-weight="600" text-anchor="start">03</text>
+<text class="ink" x="671" y="306" font-size="23" font-weight="690" text-anchor="end">458 B</text>
+<rect x="493" y="325" width="180" height="18" rx="2" class="bg"/>
+<rect x="493" y="325" width="23" height="18" rx="2" class="blue"/>
+<rect x="516" y="325" width="157" height="18" rx="2" class="teal"/>
+<rect x="32" y="375" width="210" height="91" rx="14" class="card"/>
+<text class="muted" x="47" y="411" font-size="20" font-weight="600" text-anchor="start">04</text>
+<text class="ink" x="225" y="411" font-size="23" font-weight="690" text-anchor="end">458 B</text>
+<rect x="47" y="430" width="180" height="18" rx="2" class="bg"/>
+<rect x="47" y="430" width="23" height="18" rx="2" class="blue"/>
+<rect x="70" y="430" width="157" height="18" rx="2" class="teal"/>
+<rect x="255" y="375" width="210" height="91" rx="14" class="card"/>
+<text class="muted" x="270" y="411" font-size="20" font-weight="600" text-anchor="start">05</text>
+<text class="ink" x="448" y="411" font-size="23" font-weight="690" text-anchor="end">458 B</text>
+<rect x="270" y="430" width="180" height="18" rx="2" class="bg"/>
+<rect x="270" y="430" width="23" height="18" rx="2" class="blue"/>
+<rect x="293" y="430" width="157" height="18" rx="2" class="teal"/>
+<rect x="478" y="375" width="210" height="91" rx="14" class="card"/>
+<text class="muted" x="493" y="411" font-size="20" font-weight="600" text-anchor="start">06</text>
+<text class="ink" x="671" y="411" font-size="23" font-weight="690" text-anchor="end">458 B</text>
+<rect x="493" y="430" width="180" height="18" rx="2" class="bg"/>
+<rect x="493" y="430" width="23" height="18" rx="2" class="blue"/>
+<rect x="516" y="430" width="157" height="18" rx="2" class="teal"/>
+<rect x="32" y="480" width="210" height="91" rx="14" class="card"/>
+<text class="muted" x="47" y="516" font-size="20" font-weight="600" text-anchor="start">07</text>
+<text class="ink" x="225" y="516" font-size="23" font-weight="690" text-anchor="end">458 B</text>
+<rect x="47" y="535" width="180" height="18" rx="2" class="bg"/>
+<rect x="47" y="535" width="23" height="18" rx="2" class="blue"/>
+<rect x="70" y="535" width="157" height="18" rx="2" class="teal"/>
+<rect x="255" y="480" width="210" height="91" rx="14" class="card"/>
+<text class="muted" x="270" y="516" font-size="20" font-weight="600" text-anchor="start">08</text>
+<text class="ink" x="448" y="516" font-size="23" font-weight="690" text-anchor="end">458 B</text>
+<rect x="270" y="535" width="180" height="18" rx="2" class="bg"/>
+<rect x="270" y="535" width="23" height="18" rx="2" class="blue"/>
+<rect x="293" y="535" width="157" height="18" rx="2" class="teal"/>
+<rect x="478" y="480" width="210" height="91" rx="14" class="card"/>
+<text class="muted" x="493" y="516" font-size="20" font-weight="600" text-anchor="start">09</text>
+<text class="ink" x="671" y="516" font-size="23" font-weight="690" text-anchor="end">199 B</text>
+<rect x="493" y="535" width="180" height="18" rx="2" class="bg"/>
+<rect x="493" y="535" width="23" height="18" rx="2" class="blue"/>
+<rect x="516" y="535" width="55" height="18" rx="2" class="teal"/>
+<rect x="51" y="601" width="20" height="18" rx="3" class="blue"/>
+<text class="ink" x="86" y="618" font-size="22" font-weight="560" text-anchor="start">每帧头部 58 B</text>
+<rect x="375" y="601" width="20" height="18" rx="3" class="teal"/>
+<text class="ink" x="410" y="618" font-size="22" font-weight="560" text-anchor="start">尾帧净载荷 141 B</text>
+<text class="teal" x="360" y="666" font-size="24" font-weight="720" text-anchor="middle">9 帧合计 3,863 B，未计重复播放</text>
+<rect x="32" y="699" width="656" height="2" rx="0" class="sep"/>
+<text class="muted" x="360" y="747" font-size="22" font-weight="540" text-anchor="middle">图中按播放次序编号，协议序号从 0 开始</text>
+</svg>

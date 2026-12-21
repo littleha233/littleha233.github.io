@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 798" width="720" height="798" role="img" aria-labelledby="title desc"><title id="title">旧备份为何可能需要拒绝</title><desc id="desc">独立的当前权限和历史材料一起决定能否恢复某个动作。</desc><style>
+text{font-family:"Noto Sans CJK SC","PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+.bg{fill:#f1f5f7}.ink{fill:#102d41}.muted{fill:#415f70}.card{fill:#ffffff}.teal{fill:#006c64}.blue{fill:#355cad}.amber{fill:#a0481c}.lite{fill:#d7eee9}.ice{fill:#e0e8fc}.warn{fill:#ffead9}.ln{stroke:#668695}.sep{fill:#c1d1d7}
+@media(prefers-color-scheme:dark){.bg{fill:#0f1b29}.ink{fill:#eff8ff}.muted{fill:#bbd0da}.card{fill:#1c2f41}.teal{fill:#72dfcd}.blue{fill:#9dbaff}.amber{fill:#ffc198}.lite{fill:#143e42}.ice{fill:#243a60}.warn{fill:#4a3028}.ln{stroke:#96bcc6}.sep{fill:#415a73}}
+</style>
+<defs><marker id="arr" viewBox="0 0 10 10" markerWidth="5" markerHeight="5" refX="9" refY="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 Z" class="muted"/></marker></defs>
+<rect x="0" y="0" width="720" height="798" rx="20" class="bg"/>
+<rect x="34" y="32" width="8" height="22" rx="2" class="teal"/>
+<text class="teal" x="56" y="51" font-size="21" font-weight="720" text-anchor="start">PQC  /  11     RECOVERY</text>
+<text class="ink" x="32" y="105" font-size="34" font-weight="720" text-anchor="start">旧备份为何可能需要拒绝</text>
+<rect x="32" y="144" width="316" height="100" rx="14" class="ice"/>
+<text class="blue" x="190.0" y="184" font-size="27" font-weight="700" text-anchor="middle">历史密封包</text>
+<text class="ink" x="190.0" y="222" font-size="23" font-weight="520" text-anchor="middle">密文、随机数、标签</text>
+<rect x="372" y="144" width="316" height="100" rx="14" class="lite"/>
+<text class="teal" x="530.0" y="184" font-size="27" font-weight="700" text-anchor="middle">当前权限清单</text>
+<text class="ink" x="530.0" y="222" font-size="23" font-weight="520" text-anchor="middle">最低代际与生效状态</text>
+<path d="M190 244 L190 264" fill="none" stroke-width="3" class="ln" />
+<path d="M530 244 L530 264" fill="none" stroke-width="3" class="ln" />
+<path d="M190 264 L530 264" fill="none" stroke-width="3" class="ln" />
+<path d="M360 264 L360 290" fill="none" stroke-width="3" class="ln" marker-end="url(#arr)"/>
+<rect x="32" y="290" width="656" height="100" rx="14" class="warn"/>
+<text class="amber" x="360.0" y="330" font-size="27" font-weight="700" text-anchor="middle">先检查代际和用途</text>
+<text class="ink" x="360.0" y="368" font-size="23" font-weight="520" text-anchor="middle">最低代际为 8 时，第 7 代在这里停止</text>
+<path d="M360 390 L360 421" fill="none" stroke-width="3" class="ln" marker-end="url(#arr)"/>
+<rect x="32" y="421" width="656" height="100" rx="14" class="card"/>
+<text class="ink" x="360.0" y="461" font-size="27" font-weight="700" text-anchor="middle">认证解密，再由种子重算公钥</text>
+<text class="ink" x="360.0" y="499" font-size="23" font-weight="520" text-anchor="middle">与独立登记的指纹一致才能继续</text>
+<path d="M360 521 L360 552" fill="none" stroke-width="3" class="ln" marker-end="url(#arr)"/>
+<rect x="32" y="552" width="656" height="100" rx="14" class="lite"/>
+<text class="teal" x="360.0" y="592" font-size="27" font-weight="700" text-anchor="middle">隔离挑战与外部核账</text>
+<text class="ink" x="360.0" y="630" font-size="23" font-weight="520" text-anchor="middle">验证用途、当前账户权限和旧主隔离</text>
+<text class="muted" x="360" y="688" font-size="23" font-weight="520" text-anchor="middle">密钥正确仍需按动作重新授权</text>
+<rect x="32" y="716" width="656" height="2" rx="0" class="sep"/>
+<text class="muted" x="360" y="764" font-size="22" font-weight="540" text-anchor="middle">备份对象数无法代表可用的业务能力数</text>
+</svg>

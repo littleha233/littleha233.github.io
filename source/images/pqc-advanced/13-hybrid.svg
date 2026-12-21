@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 745" width="720" height="745" role="img" aria-labelledby="title desc"><title id="title">四份签名，几张完整票</title><desc id="desc">传统侧 A、B 与后量子侧 B、C 分别通过，但逐人配对后仅 B 完整。</desc><style>
+text{font-family:"Noto Sans CJK SC","PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+.bg{fill:#f1f5f7}.ink{fill:#102d41}.muted{fill:#415f70}.card{fill:#ffffff}.teal{fill:#006c64}.blue{fill:#355cad}.amber{fill:#a0481c}.lite{fill:#d7eee9}.ice{fill:#e0e8fc}.warn{fill:#ffead9}.ln{stroke:#668695}.sep{fill:#c1d1d7}
+@media(prefers-color-scheme:dark){.bg{fill:#0f1b29}.ink{fill:#eff8ff}.muted{fill:#bbd0da}.card{fill:#1c2f41}.teal{fill:#72dfcd}.blue{fill:#9dbaff}.amber{fill:#ffc198}.lite{fill:#143e42}.ice{fill:#243a60}.warn{fill:#4a3028}.ln{stroke:#96bcc6}.sep{fill:#415a73}}
+</style>
+<defs><marker id="arr" viewBox="0 0 10 10" markerWidth="5" markerHeight="5" refX="9" refY="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 Z" class="muted"/></marker></defs>
+<rect x="0" y="0" width="720" height="745" rx="20" class="bg"/>
+<rect x="34" y="32" width="8" height="22" rx="2" class="teal"/>
+<text class="teal" x="56" y="51" font-size="21" font-weight="720" text-anchor="start">PQC  /  13     POLICY</text>
+<text class="ink" x="32" y="105" font-size="34" font-weight="720" text-anchor="start">四份签名，几张完整票</text>
+<rect x="32" y="143" width="656" height="293" rx="14" class="card"/>
+<text class="muted" x="97" y="188" font-size="23" font-weight="620" text-anchor="middle">成员</text>
+<text class="muted" x="233" y="188" font-size="23" font-weight="620" text-anchor="middle">传统签名</text>
+<text class="muted" x="430" y="188" font-size="23" font-weight="620" text-anchor="middle">后量子签名</text>
+<text class="muted" x="606" y="188" font-size="23" font-weight="620" text-anchor="middle">完整票</text>
+<text class="ink" x="97" y="248" font-size="26" font-weight="750" text-anchor="middle">A</text>
+<rect x="169" y="211" width="128" height="52" rx="9" class="lite"/>
+<text class="teal" x="233" y="246" font-size="22" font-weight="650" text-anchor="middle">有效</text>
+<rect x="366" y="211" width="128" height="52" rx="9" class="bg"/>
+<text class="muted" x="430" y="246" font-size="22" font-weight="650" text-anchor="middle">缺失</text>
+<rect x="542" y="211" width="128" height="52" rx="9" class="bg"/>
+<text class="muted" x="606" y="246" font-size="22" font-weight="650" text-anchor="middle">缺项</text>
+<text class="ink" x="97" y="320" font-size="26" font-weight="750" text-anchor="middle">B</text>
+<rect x="169" y="283" width="128" height="52" rx="9" class="lite"/>
+<text class="teal" x="233" y="318" font-size="22" font-weight="650" text-anchor="middle">有效</text>
+<rect x="366" y="283" width="128" height="52" rx="9" class="lite"/>
+<text class="teal" x="430" y="318" font-size="22" font-weight="650" text-anchor="middle">有效</text>
+<rect x="542" y="283" width="128" height="52" rx="9" class="lite"/>
+<text class="teal" x="606" y="318" font-size="22" font-weight="650" text-anchor="middle">计票</text>
+<text class="ink" x="97" y="392" font-size="26" font-weight="750" text-anchor="middle">C</text>
+<rect x="169" y="355" width="128" height="52" rx="9" class="bg"/>
+<text class="muted" x="233" y="390" font-size="22" font-weight="650" text-anchor="middle">缺失</text>
+<rect x="366" y="355" width="128" height="52" rx="9" class="lite"/>
+<text class="teal" x="430" y="390" font-size="22" font-weight="650" text-anchor="middle">有效</text>
+<rect x="542" y="355" width="128" height="52" rx="9" class="bg"/>
+<text class="muted" x="606" y="390" font-size="22" font-weight="650" text-anchor="middle">缺项</text>
+<path d="M360 436 L360 456" fill="none" stroke-width="3" class="ln" />
+<path d="M190 456 L530 456" fill="none" stroke-width="3" class="ln" />
+<path d="M190 456 L190 482" fill="none" stroke-width="3" class="ln" marker-end="url(#arr)"/>
+<path d="M530 456 L530 482" fill="none" stroke-width="3" class="ln" marker-end="url(#arr)"/>
+<rect x="32" y="482" width="316" height="100" rx="14" class="lite"/>
+<text class="teal" x="190.0" y="522" font-size="27" font-weight="700" text-anchor="middle">两侧各二人</text>
+<text class="ink" x="190.0" y="560" font-size="23" font-weight="520" text-anchor="middle">符合这条规则</text>
+<rect x="372" y="482" width="316" height="100" rx="14" class="warn"/>
+<text class="amber" x="530.0" y="522" font-size="27" font-weight="700" text-anchor="middle">逐人双签二票</text>
+<text class="ink" x="530.0" y="560" font-size="23" font-weight="520" text-anchor="middle">拒绝，只有 B 完整</text>
+<text class="ink" x="360" y="627" font-size="24" font-weight="630" text-anchor="middle">先绑定登记成员，再按唯一身份计票</text>
+<rect x="32" y="663" width="656" height="2" rx="0" class="sep"/>
+<text class="muted" x="360" y="711" font-size="22" font-weight="540" text-anchor="middle">策略代际与成员表也进入待签意图</text>
+</svg>

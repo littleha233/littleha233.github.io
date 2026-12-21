@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 831" width="720" height="831" role="img" aria-labelledby="title desc"><title id="title">标准验签器能看见什么</title><desc id="desc">成员和轮次在内侧，外部以标准接口验证最终输出。</desc><style>
+text{font-family:"Noto Sans CJK SC","PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+.bg{fill:#f1f5f7}.ink{fill:#102d41}.muted{fill:#415f70}.card{fill:#ffffff}.teal{fill:#006c64}.blue{fill:#355cad}.amber{fill:#a0481c}.lite{fill:#d7eee9}.ice{fill:#e0e8fc}.warn{fill:#ffead9}.ln{stroke:#668695}.sep{fill:#c1d1d7}
+@media(prefers-color-scheme:dark){.bg{fill:#0f1b29}.ink{fill:#eff8ff}.muted{fill:#bbd0da}.card{fill:#1c2f41}.teal{fill:#72dfcd}.blue{fill:#9dbaff}.amber{fill:#ffc198}.lite{fill:#143e42}.ice{fill:#243a60}.warn{fill:#4a3028}.ln{stroke:#96bcc6}.sep{fill:#415a73}}
+</style>
+<defs><marker id="arr" viewBox="0 0 10 10" markerWidth="5" markerHeight="5" refX="9" refY="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 Z" class="muted"/></marker></defs>
+<rect x="0" y="0" width="720" height="831" rx="20" class="bg"/>
+<rect x="34" y="32" width="8" height="22" rx="2" class="teal"/>
+<text class="teal" x="56" y="51" font-size="21" font-weight="720" text-anchor="start">PQC  /  12     THRESHOLD</text>
+<text class="ink" x="32" y="105" font-size="34" font-weight="720" text-anchor="start">标准验签器能看见什么</text>
+<rect x="32" y="144" width="210" height="77" rx="14" class="lite"/>
+<text class="teal" x="137" y="191" font-size="26" font-weight="700" text-anchor="middle">A · 参与</text>
+<path d="M137 221 L137 259" fill="none" stroke-width="3" class="ln" marker-end="url(#arr)"/>
+<rect x="255" y="144" width="210" height="77" rx="14" class="card"/>
+<text class="muted" x="360" y="191" font-size="26" font-weight="700" text-anchor="middle">B · 未选</text>
+<rect x="478" y="144" width="210" height="77" rx="14" class="lite"/>
+<text class="teal" x="583" y="191" font-size="26" font-weight="700" text-anchor="middle">C · 参与</text>
+<path d="M583 221 L583 259" fill="none" stroke-width="3" class="ln" marker-end="url(#arr)"/>
+<rect x="32" y="259" width="656" height="100" rx="14" class="card"/>
+<text class="ink" x="360.0" y="299" font-size="27" font-weight="700" text-anchor="middle">一次尝试 · 三轮交换</text>
+<text class="ink" x="360.0" y="337" font-size="23" font-weight="520" text-anchor="middle">当前成员为 A 和 C，保留各自的临时状态</text>
+<path d="M190 359 L190 389" fill="none" stroke-width="3" class="ln" marker-end="url(#arr)"/>
+<path d="M530 359 L530 389" fill="none" stroke-width="3" class="ln" marker-end="url(#arr)"/>
+<rect x="32" y="390" width="316" height="100" rx="14" class="lite"/>
+<text class="teal" x="190.0" y="430" font-size="27" font-weight="700" text-anchor="middle">组合成功</text>
+<text class="ink" x="190.0" y="468" font-size="23" font-weight="520" text-anchor="middle">输出一份签名</text>
+<rect x="372" y="390" width="316" height="100" rx="14" class="warn"/>
+<text class="amber" x="530.0" y="430" font-size="27" font-weight="700" text-anchor="middle">未形成签名</text>
+<text class="ink" x="530.0" y="468" font-size="23" font-weight="520" text-anchor="middle">按协议全新尝试</text>
+<path d="M190 490 L190 574" fill="none" stroke-width="3" class="ln" marker-end="url(#arr)"/>
+<path d="M346 530 L677 530" fill="none" stroke-width="3" class="ln"  stroke-dasharray="6 7"/>
+<text class="muted" x="510" y="563" font-size="22" font-weight="520" text-anchor="middle">外部验证边界</text>
+<rect x="32" y="574" width="656" height="100" rx="14" class="ice"/>
+<text class="blue" x="360.0" y="614" font-size="27" font-weight="700" text-anchor="middle">Go 标准库验签</text>
+<text class="ink" x="360.0" y="652" font-size="23" font-weight="520" text-anchor="middle">公钥、原消息、上下文和最终签名</text>
+<text class="amber" x="360" y="717" font-size="22" font-weight="650" text-anchor="middle">谁参加了签署，另查经认证的内部记录</text>
+<rect x="32" y="749" width="656" height="2" rx="0" class="sep"/>
+<text class="muted" x="360" y="797" font-size="22" font-weight="540" text-anchor="middle">实验为单进程集中生成份额，未执行 DKG</text>
+</svg>
