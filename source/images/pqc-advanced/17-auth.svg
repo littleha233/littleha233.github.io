@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 778" width="720" height="778" role="img" aria-labelledby="title desc">
+<title id="title">一笔付款可能留下三种标识</title><desc id="desc">账户授权可直接执行，也可经用户操作提交，应用还要验证实际资产变化。</desc>
+<style>
+text{font-family:"Noto Sans CJK SC","PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+.bg{fill:#f1f5f7}.ink{fill:#102d41}.muted{fill:#415f70}.card{fill:#ffffff}.teal{fill:#006c64}.blue{fill:#355cad}.amber{fill:#a0481c}.lite{fill:#d7eee9}.ice{fill:#e0e8fc}.warn{fill:#ffead9}.ln{stroke:#668695}.sep{fill:#c1d1d7}
+@media(prefers-color-scheme:dark){.bg{fill:#0f1b29}.ink{fill:#eff8ff}.muted{fill:#bbd0da}.card{fill:#1c2f41}.teal{fill:#72dfcd}.blue{fill:#9dbaff}.amber{fill:#ffc198}.lite{fill:#143e42}.ice{fill:#243a60}.warn{fill:#4a3028}.ln{stroke:#96bcc6}.sep{fill:#415a73}}
+</style>
+<rect x="0" y="0" width="720" height="778" rx="22" class="bg"/>
+<rect x="34" y="31" width="8" height="22" rx="2" class="teal"/>
+<text x="55" y="51" class="teal" font-size="20" font-weight="700" text-anchor="start">PQC  /  17     ETHEREUM    /    AUTHORIZATION</text>
+<text x="32" y="105" class="ink" font-size="34" font-weight="750" text-anchor="start">一笔付款可能留下三种标识</text>
+<rect x="32" y="137" width="656" height="101" rx="14" class="card"/>
+<rect x="32" y="151" width="7" height="73" rx="3" class="blue"/>
+<text x="360" y="178" class="blue" font-size="27" font-weight="700" text-anchor="middle">A、B 批准账户动作</text>
+<text x="360" y="215" class="ink" font-size="22" font-weight="500" text-anchor="middle">例如 Safe 的 safeTxHash，具体字段由账户规定</text>
+<path class="ln" d="M360 238 L360 252" fill="none" stroke-width="2.8" />
+<path class="ln" d="M190 252 L530 252" fill="none" stroke-width="2.8" />
+<path class="ln" d="M190 252 L190 278" fill="none" stroke-width="2.8" />
+<path class="ln" d="M182 269 L190 278 l8 -9" stroke-width="3" fill="none"/>
+<path class="ln" d="M530 252 L530 278" fill="none" stroke-width="2.8" />
+<path class="ln" d="M522 269 L530 278 l8 -9" stroke-width="3" fill="none"/>
+<rect x="32" y="282" width="318" height="124" rx="14" class="lite"/>
+<text x="191" y="316" class="teal" font-size="22" font-weight="750" text-anchor="middle">直接执行</text>
+<text x="191" y="354" class="ink" font-size="26" font-weight="700" text-anchor="middle">合约调用</text>
+<text x="191" y="387" class="muted" font-size="21" font-weight="500" text-anchor="middle">无须用户操作哈希</text>
+<rect x="370" y="282" width="318" height="124" rx="14" class="ice"/>
+<text x="529" y="316" class="blue" font-size="22" font-weight="750" text-anchor="middle">ERC-4337 路径</text>
+<text x="529" y="354" class="ink" font-size="26" font-weight="700" text-anchor="middle">userOpHash</text>
+<text x="529" y="387" class="muted" font-size="21" font-weight="500" text-anchor="middle">依赖 EntryPoint 版本</text>
+<path class="ln" d="M190 406 L190 420" fill="none" stroke-width="2.8" />
+<path class="ln" d="M530 406 L530 420" fill="none" stroke-width="2.8" />
+<path class="ln" d="M190 420 L530 420" fill="none" stroke-width="2.8" />
+<path class="ln" d="M360 420 L360 441" fill="none" stroke-width="2.8" />
+<path class="ln" d="M352 432 L360 441 l8 -9" stroke-width="3" fill="none"/>
+<rect x="32" y="445" width="656" height="101" rx="14" class="card"/>
+<rect x="32" y="459" width="7" height="73" rx="3" class="blue"/>
+<text x="360" y="486" class="blue" font-size="27" font-weight="700" text-anchor="middle">外层提交者或打包者  ·  txHash</text>
+<text x="360" y="523" class="ink" font-size="22" font-weight="500" text-anchor="middle">网络验证提交交易，账户仍要核实内部授权</text>
+<path class="ln" d="M360 546 L360 568" fill="none" stroke-width="2.8" />
+<path class="ln" d="M352 559 L360 568 l8 -9" stroke-width="3" fill="none"/>
+<rect x="32" y="572" width="656" height="101" rx="14" class="card"/>
+<rect x="32" y="586" width="7" height="73" rx="3" class="teal"/>
+<text x="360" y="613" class="teal" font-size="27" font-weight="700" text-anchor="middle">核对业务动作与实际执行结果</text>
+<text x="360" y="650" class="ink" font-size="22" font-weight="500" text-anchor="middle">检查内层状态、代币变化和收款人</text>
+<rect x="32" y="691" width="656" height="59" rx="10" class="warn"/>
+<text x="360" y="730" class="amber" font-size="23" font-weight="700" text-anchor="middle">分别记录各层标识，检查模块与历史额度</text>
+</svg>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 806" width="720" height="806" role="img" aria-labelledby="title desc">
+<title id="title">同一事件只能履行一次</title><desc id="desc">源事件身份保持稳定。更换批准时期可以产生新凭证，但消费状态不得重置。</desc>
+<style>
+text{font-family:"Noto Sans CJK SC","PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+.bg{fill:#f1f5f7}.ink{fill:#102d41}.muted{fill:#415f70}.card{fill:#ffffff}.teal{fill:#006c64}.blue{fill:#355cad}.amber{fill:#a0481c}.lite{fill:#d7eee9}.ice{fill:#e0e8fc}.warn{fill:#ffead9}.ln{stroke:#668695}.sep{fill:#c1d1d7}
+@media(prefers-color-scheme:dark){.bg{fill:#0f1b29}.ink{fill:#eff8ff}.muted{fill:#bbd0da}.card{fill:#1c2f41}.teal{fill:#72dfcd}.blue{fill:#9dbaff}.amber{fill:#ffc198}.lite{fill:#143e42}.ice{fill:#243a60}.warn{fill:#4a3028}.ln{stroke:#96bcc6}.sep{fill:#415a73}}
+</style>
+<rect x="0" y="0" width="720" height="806" rx="22" class="bg"/>
+<rect x="34" y="31" width="8" height="22" rx="2" class="teal"/>
+<text x="55" y="51" class="teal" font-size="20" font-weight="700" text-anchor="start">PQC  /  21     BRIDGE    /    SETTLEMENT</text>
+<text x="32" y="105" class="ink" font-size="34" font-weight="750" text-anchor="start">同一事件只能履行一次</text>
+<rect x="32" y="134" width="656" height="101" rx="14" class="card"/>
+<rect x="32" y="148" width="7" height="73" rx="3" class="blue"/>
+<text x="360" y="175" class="blue" font-size="27" font-weight="700" text-anchor="middle">源事件  ·  固定业务身份</text>
+<text x="360" y="212" class="ink" font-size="22" font-weight="500" text-anchor="middle">源网络 1001、发射者、源序号 41</text>
+<path class="ln" d="M360 235 L360 249" fill="none" stroke-width="2.8" />
+<path class="ln" d="M190 249 L530 249" fill="none" stroke-width="2.8" />
+<path class="ln" d="M190 249 L190 271" fill="none" stroke-width="2.8" />
+<path class="ln" d="M182 262 L190 271 l8 -9" stroke-width="3" fill="none"/>
+<path class="ln" d="M530 249 L530 271" fill="none" stroke-width="2.8" />
+<path class="ln" d="M522 262 L530 271 l8 -9" stroke-width="3" fill="none"/>
+<rect x="32" y="275" width="318" height="124" rx="14" class="ice"/>
+<text x="191" y="309" class="blue" font-size="22" font-weight="750" text-anchor="middle">时期 7</text>
+<text x="191" y="347" class="ink" font-size="26" font-weight="700" text-anchor="middle">旧名册批准</text>
+<text x="191" y="380" class="muted" font-size="21" font-weight="500" text-anchor="middle">已产生一笔交付任务</text>
+<rect x="370" y="275" width="318" height="124" rx="14" class="lite"/>
+<text x="529" y="309" class="teal" font-size="22" font-weight="750" text-anchor="middle">时期 8</text>
+<text x="529" y="347" class="ink" font-size="26" font-weight="700" text-anchor="middle">新名册再批准</text>
+<text x="529" y="380" class="muted" font-size="21" font-weight="500" text-anchor="middle">有效凭证可以变化</text>
+<path class="ln" d="M190 399 L190 413" fill="none" stroke-width="2.8" />
+<path class="ln" d="M530 399 L530 413" fill="none" stroke-width="2.8" />
+<path class="ln" d="M190 413 L530 413" fill="none" stroke-width="2.8" />
+<path class="ln" d="M360 413 L360 434" fill="none" stroke-width="2.8" />
+<path class="ln" d="M352 425 L360 434 l8 -9" stroke-width="3" fill="none"/>
+<rect x="32" y="438" width="656" height="101" rx="14" class="card"/>
+<rect x="32" y="452" width="7" height="73" rx="3" class="teal"/>
+<text x="360" y="479" class="teal" font-size="27" font-weight="700" text-anchor="middle">按同一业务键核对消费记录</text>
+<text x="360" y="516" class="ink" font-size="22" font-weight="500" text-anchor="middle">绑定稳定区块和付款内容，冲突时隔离</text>
+<path class="ln" d="M360 539 L360 553" fill="none" stroke-width="2.8" />
+<path class="ln" d="M190 553 L530 553" fill="none" stroke-width="2.8" />
+<path class="ln" d="M190 553 L190 572" fill="none" stroke-width="2.8" />
+<path class="ln" d="M182 563 L190 572 l8 -9" stroke-width="3" fill="none"/>
+<path class="ln" d="M530 553 L530 572" fill="none" stroke-width="2.8" />
+<path class="ln" d="M522 563 L530 572 l8 -9" stroke-width="3" fill="none"/>
+<rect x="32" y="576" width="318" height="124" rx="14" class="lite"/>
+<text x="191" y="610" class="teal" font-size="22" font-weight="750" text-anchor="middle">已经完成</text>
+<text x="191" y="648" class="ink" font-size="26" font-weight="700" text-anchor="middle">补齐回执</text>
+<text x="191" y="681" class="muted" font-size="21" font-weight="500" text-anchor="middle">不重复安排付款</text>
+<rect x="370" y="576" width="318" height="124" rx="14" class="warn"/>
+<text x="529" y="610" class="amber" font-size="22" font-weight="750" text-anchor="middle">结果未知</text>
+<text x="529" y="648" class="ink" font-size="26" font-weight="700" text-anchor="middle">保留预占</text>
+<text x="529" y="681" class="muted" font-size="21" font-weight="500" text-anchor="middle">先核查目标链状态</text>
+<rect x="32" y="719" width="656" height="59" rx="10" class="lite"/>
+<text x="360" y="758" class="teal" font-size="23" font-weight="700" text-anchor="middle">名册可以轮换，已消费记录必须延续</text>
+</svg>

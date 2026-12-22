@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 796" width="720" height="796" role="img" aria-labelledby="title desc">
+<title id="title">从直接最终确定到附加证明</title><desc id="desc">草案将直接最终确定、重放和祖先检查作为投票前提。证明连续性另行验证。</desc>
+<style>
+text{font-family:"Noto Sans CJK SC","PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+.bg{fill:#f1f5f7}.ink{fill:#102d41}.muted{fill:#415f70}.card{fill:#ffffff}.teal{fill:#006c64}.blue{fill:#355cad}.amber{fill:#a0481c}.lite{fill:#d7eee9}.ice{fill:#e0e8fc}.warn{fill:#ffead9}.ln{stroke:#668695}.sep{fill:#c1d1d7}
+@media(prefers-color-scheme:dark){.bg{fill:#0f1b29}.ink{fill:#eff8ff}.muted{fill:#bbd0da}.card{fill:#1c2f41}.teal{fill:#72dfcd}.blue{fill:#9dbaff}.amber{fill:#ffc198}.lite{fill:#143e42}.ice{fill:#243a60}.warn{fill:#4a3028}.ln{stroke:#96bcc6}.sep{fill:#415a73}}
+</style>
+<rect x="0" y="0" width="720" height="796" rx="22" class="bg"/>
+<rect x="34" y="31" width="8" height="22" rx="2" class="teal"/>
+<text x="55" y="51" class="teal" font-size="20" font-weight="700" text-anchor="start">PQC  /  19     CONSENSUS    /    SIMD-0772</text>
+<text x="32" y="105" class="ink" font-size="34" font-weight="750" text-anchor="start">从直接最终确定到附加证明</text>
+<rect x="32" y="133" width="656" height="101" rx="14" class="card"/>
+<rect x="32" y="147" width="7" height="73" rx="3" class="blue"/>
+<text x="360" y="174" class="blue" font-size="27" font-weight="700" text-anchor="middle">Alpenglow 直接最终确定</text>
+<text x="360" y="211" class="ink" font-size="22" font-weight="500" text-anchor="middle">确认指定槽号与区块标识，验证相应证书</text>
+<rect x="32" y="246" width="656" height="102" rx="14" class="card"/>
+<rect x="46" y="260" width="76" height="74" rx="12" class="ice"/>
+<text x="84" y="306" class="blue" font-size="26" font-weight="750" text-anchor="middle">01</text>
+<text x="143" y="287" class="ink" font-size="26" font-weight="700" text-anchor="start">本地重放与祖先检查</text>
+<text x="143" y="323" class="muted" font-size="22" font-weight="500" text-anchor="start">与上次投票同块，或为其后代</text>
+<rect x="32" y="360" width="656" height="102" rx="14" class="card"/>
+<rect x="46" y="374" width="76" height="74" rx="12" class="ice"/>
+<text x="84" y="420" class="blue" font-size="26" font-weight="750" text-anchor="middle">02</text>
+<text x="143" y="401" class="ink" font-size="26" font-weight="700" text-anchor="start">验证者发送附加投票</text>
+<text x="143" y="437" class="muted" font-size="22" font-weight="500" text-anchor="start">ML-DSA-44 签名分为三个片段</text>
+<rect x="32" y="474" width="656" height="102" rx="14" class="card"/>
+<rect x="46" y="488" width="76" height="74" rx="12" class="lite"/>
+<text x="84" y="534" class="teal" font-size="26" font-weight="750" text-anchor="middle">03</text>
+<text x="143" y="515" class="ink" font-size="26" font-weight="700" text-anchor="start">观察者按账户重组并计权</text>
+<text x="143" y="551" class="muted" font-size="22" font-weight="500" text-anchor="start">同一组有效投票同时满足两期门槛</text>
+<rect x="32" y="588" width="656" height="102" rx="14" class="card"/>
+<rect x="46" y="602" width="76" height="74" rx="12" class="warn"/>
+<text x="84" y="648" class="amber" font-size="26" font-weight="750" text-anchor="middle">04</text>
+<text x="143" y="629" class="ink" font-size="26" font-weight="700" text-anchor="start">核对激活以来每期的直接证明</text>
+<text x="143" y="665" class="muted" font-size="22" font-weight="500" text-anchor="start">某一期缺失，后续结果暂停报告</text>
+<rect x="32" y="709" width="656" height="59" rx="10" class="lite"/>
+<text x="360" y="748" class="teal" font-size="23" font-weight="700" text-anchor="middle">常规确认与附加证明分别记录</text>
+</svg>

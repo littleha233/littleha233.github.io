@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 700" width="720" height="700" role="img" aria-labelledby="title desc">
+<title id="title">一份提案格式的签名占多少空间</title><desc id="desc">按 SIMD-0759 的示例格式测得签名区 3734 字节，样本消息 156 字节。两根横条使用相同尺度。</desc>
+<style>
+text{font-family:"Noto Sans CJK SC","PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+.bg{fill:#f1f5f7}.ink{fill:#102d41}.muted{fill:#415f70}.card{fill:#ffffff}.teal{fill:#006c64}.blue{fill:#355cad}.amber{fill:#a0481c}.lite{fill:#d7eee9}.ice{fill:#e0e8fc}.warn{fill:#ffead9}.ln{stroke:#668695}.sep{fill:#c1d1d7}
+@media(prefers-color-scheme:dark){.bg{fill:#0f1b29}.ink{fill:#eff8ff}.muted{fill:#bbd0da}.card{fill:#1c2f41}.teal{fill:#72dfcd}.blue{fill:#9dbaff}.amber{fill:#ffc198}.lite{fill:#143e42}.ice{fill:#243a60}.warn{fill:#4a3028}.ln{stroke:#96bcc6}.sep{fill:#415a73}}
+</style>
+<rect x="0" y="0" width="720" height="700" rx="22" class="bg"/>
+<rect x="34" y="31" width="8" height="22" rx="2" class="teal"/>
+<text x="55" y="51" class="teal" font-size="20" font-weight="700" text-anchor="start">PQC  /  18     SOLANA    /    BYTES</text>
+<text x="32" y="105" class="ink" font-size="34" font-weight="750" text-anchor="start">一份提案格式的签名占多少空间</text>
+<rect x="32" y="138" width="656" height="158" rx="14" class="card"/>
+<text x="55" y="180" class="muted" font-size="24" font-weight="600" text-anchor="start">带类型签名</text>
+<text x="662" y="182" class="ink" font-size="32" font-weight="750" text-anchor="end">3,734 B</text>
+<rect x="56" y="201" width="215" height="16" rx="4" class="teal"/>
+<rect x="274" y="201" width="389" height="16" rx="4" class="blue"/>
+<text x="55" y="255" class="teal" font-size="23" font-weight="600" text-anchor="start">公钥 1,312</text>
+<text x="286" y="255" class="blue" font-size="23" font-weight="600" text-anchor="start">签名 2,420</text>
+<text x="662" y="255" class="muted" font-size="22" font-weight="550" text-anchor="end">另加 2 B</text>
+<rect x="32" y="310" width="656" height="103" rx="14" class="card"/>
+<text x="56" y="348" class="ink" font-size="23" font-weight="600" text-anchor="start">预算 4,096 B</text>
+<text x="662" y="348" class="amber" font-size="23" font-weight="700" text-anchor="end">剩余 206 B</text>
+<rect x="56" y="370" width="304" height="24" rx="4" class="sep"/>
+<rect x="56" y="370" width="288" height="24" rx="4" class="blue"/>
+<rect x="56" y="370" width="11" height="24" rx="3" class="teal"/>
+<rect x="32" y="425" width="656" height="103" rx="14" class="card"/>
+<text x="56" y="463" class="ink" font-size="23" font-weight="600" text-anchor="start">预算 8,192 B</text>
+<text x="662" y="463" class="teal" font-size="23" font-weight="700" text-anchor="end">剩余 4,302 B</text>
+<rect x="56" y="485" width="608" height="24" rx="4" class="sep"/>
+<rect x="56" y="485" width="288" height="24" rx="4" class="blue"/>
+<rect x="56" y="485" width="11" height="24" rx="3" class="teal"/>
+<text x="360" y="578" class="ink" font-size="24" font-weight="600" text-anchor="middle">本地样本   156 B 消息 ＋ 3,734 B 凭证</text>
+<rect x="32" y="613" width="656" height="59" rx="10" class="warn"/>
+<text x="360" y="652" class="amber" font-size="23" font-weight="700" text-anchor="middle">交易共 3,890 B，预算比较不代表主网激活</text>
+</svg>

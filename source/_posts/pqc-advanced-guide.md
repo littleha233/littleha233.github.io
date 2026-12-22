@@ -1,7 +1,7 @@
 ---
 title: "后量子密码学进阶与钱包工程实战"
 date: 2026-12-21 00:24:00
-updated: 2026-12-21 12:00:00
+updated: 2026-12-22 12:00:00
 slug: "pqc-advanced-guide"
 description: "从参数与互操作实验出发，沿密钥生命周期、链上授权和企业迁移规划 27 章学习路线。"
 categories: ["密码学与安全"]
@@ -11,7 +11,7 @@ pqc_advanced_order: 0
 
 把钱包签名换成一种新算法，需要改多少地方？只盯着签名服务，很容易先改一个函数，再把数据库里的签名字段扩到几千字节。第一次在离线设备上恢复密钥，才发现两个库给“私钥”的定义不同。第一次提交智能账户交易，又会遇到另一个问题，程序能验证新的审批，网络仍可能要求原有的交易签名。
 
-这套手册沿着一笔数字资产操作的生命周期展开。**先搞清楚算法交付了哪些字节，再追踪谁有权使用密钥、谁最终接受授权，以及旧路径如何真正失效。** 四个部分共规划 27 章。前两部分 01—15 已收录完整文章与实验，后两部分 16—27 保留学习目标。
+这套手册沿着一笔数字资产操作的生命周期展开。**先搞清楚算法交付了哪些字节，再追踪谁有权使用密钥、谁最终接受授权，以及旧路径如何真正失效。** 四个部分共规划 27 章。前三部分 01—21 已收录完整文章与实验，第四部分 22—27 保留学习目标。
 
 ![四部分学习路线与各自的验证目标。](/images/pqc-advanced/00-reading-path.svg)
 
@@ -67,16 +67,18 @@ pqc_advanced_order: 0
 
 ### 第三部分-公链与区块链应用
 
-后续规划，标题与学习目标供选读。
+[查看公链迁移状态核对表](#公链迁移状态核对表) · 2026 年 12 月 22 日
+
+已收录全文与实验。先选一条链追踪付款权限，再沿共识、证明与跨链交付检查结算依据。
 
 | 序号 | 章节 | 本章目标 |
 |---|---|---|
-| 16 | Bitcoin 后量子地址与资产迁移方案 | 按 UTXO 的花费条件与暴露历史盘点，区分提案、试验和主网激活。 |
-| 17 | Ethereum 账户抽象与后量子智能账户 | 追踪智能账户验签、外层交易、存量授权与升级权限。 |
-| 18 | Solana 后量子交易与多签钱包实践 | 区分程序审批、原生签名和付费账户，核对各环境可用性。 |
-| 19 | 后量子密码与区块链共识、验证者签名 | 建模投票、聚合、带宽和最终性约束，识别账户升级无法覆盖的部分。 |
-| 20 | 后量子密码与零知识证明、区块链扩容 | 沿证明、承诺与数据可用性逐项审查依赖，评估验证成本。 |
-| 21 | 跨链桥、预言机及多链托管的抗量子迁移 | 逐跳追踪验证规则，识别可独立放行的旧权限。 |
+| 16 | [Bitcoin 后量子地址与资产迁移方案](/posts/pqc-advanced-16-bitcoin/) | 从四笔 UTXO 推导迁移顺序，实测 Taproot 花费与控制块长度，区分 P2MR、签名提案和主网规则。 |
+| 17 | [Ethereum 账户抽象与后量子智能账户](/posts/pqc-advanced-17-ethereum/) | 串联账户权限、用户操作和外层交易，用 Go 与 ethers 交叉校验摘要及双签 ABI 成本。 |
+| 18 | [Solana 后量子交易与多签钱包实践](/posts/pqc-advanced-18-solana/) | 区分金库审批与原生签名，复算带类型签名者地址，拆出 3,890 字节的提案交易。 |
+| 19 | [后量子密码与区块链共识、验证者签名](/posts/pqc-advanced-19-consensus/) | 重组一张三片投票，复算两期权益并验证缺失一期证明时的报告边界。 |
+| 20 | [后量子密码与零知识证明、区块链扩容](/posts/pqc-advanced-20-zk-scaling/) | 用一份可验证的 Groth16 证明区分计算、外部授权和可用性，追踪递归与结算依赖。 |
+| 21 | [跨链桥、预言机及多链托管的抗量子迁移](/posts/pqc-advanced-21-bridges-oracles/) | 把锁仓事件、见证轮换、报价精度和目标链履约串成一次可复查的并发实验。 |
 
 ### 第四部分-企业级工程实践
 
@@ -126,7 +128,44 @@ go test -count=1 -v .
 
 若要把这条流程扩展为门限签名，先阅读 12。对照 `results/threshold.txt` 和 `results/go.txt`，分别计算交互协议的数据量与最终回执的数据量。两组实验的信任模型和运行边界不同，不能用九帧最终回执推断一次多方签署的扫码成本。
 
+## 第三部分的联合演练
+
+选择一笔模拟调拨做两遍评审。第一遍从 16、17、18 选对应网络，标注谁能移动资产、交易如何编码、手续费由谁承担、广播后用什么标识对账。第二遍读 19—21，让源链的证明晚到一期、付款凭证换一次名册，再让目标端回执丢失。分别写出哪些事实还能确认、哪些业务操作必须暂停。
+
+| 方向 | 阅读顺序 | 可交付的练习 |
+|---|---|---|
+| 多链交易构建 | 10、15、16—18 | 收款身份、签名对象、单位、手续费和找零验收表 |
+| 结算与风险 | 19、20、21 | 区块、证明、数据恢复和跨链消费的证据链 |
+| 签名基础设施 | 11、13、14、19、21 | 密钥轮换时在途订单、历史名册与防回退演练 |
+
+## 公链迁移状态核对表
+
+本表对应第三部分，核对日为 2026 年 12 月 22 日。用它复核旧文章时先确认目标网络、规范版本、已激活规则和具体账户。表中所说的上线来自公开资料，不表示实验曾连接相应网络。所有实验均为本地测试。
+
+| 方案与一手入口 | 当日能确认的范围 | 再次评审时需要什么证据 |
+|---|---|---|
+| [BIP141](https://bips.dev/141/) · [Taproot](https://bips.dev/341/) · [Tapscript](https://bips.dev/342/) | 既有主网规则，用于体积与脚本验证基线 | 核对节点策略、脚本类型及签名哈希模式 |
+| [P2MR](https://bips.dev/360/) · [退出时间表](https://bips.dev/361/) | 规范草案与信息类提案，不能给出主网截止日期 | 分别查共识变更、激活点和钱包支持 |
+| [分类草案](https://github.com/duncan0k/pubkey-exposure-classification/blob/main/bip-0362.md) · [SHRINCS](https://github.com/bitcoin/bips/pull/2407) · [Signet](https://shrincsnet.com/) | 作者分类稿、签名提案评审与单独实验网络 | 核对 PR、版本、网络参数和被验证的操作 |
+| [ERC-1271](https://eips.ethereum.org/EIPS/eip-1271) · [ERC-4337](https://eips.ethereum.org/EIPS/eip-4337) · [EIP-7702](https://eips.ethereum.org/EIPS/eip-7702) | 合约验签、用户操作和已有账户委托各有权限边界 | 检查链、EntryPoint 版本、被委托代码及升级和恢复权限 |
+| [8141](https://eips.ethereum.org/EIPS/eip-8141) · [7851](https://eips.ethereum.org/EIPS/eip-7851) · [8151](https://eips.ethereum.org/EIPS/eip-8151) · [8565](https://eips.ethereum.org/EIPS/eip-8565) · [版本记录](https://pq.ethereum.org/briefs/eip8565/) | 草案、升级计划与开发网分别记录。12 月 21 日 VOUCH 已单列 | 对比联合开发网使用的旧版与部署前规范 |
+| [登记](https://pq.ethereum.org/briefs/eip8483/) · [Orbit](https://pq.ethereum.org/briefs/pq-orbit/) · [Gasper](https://pq.ethereum.org/briefs/eip8530/) | 登记与 Orbit 有开发网进展，PQ Gasper 是另一条提案路径 | 分别核对密钥登记、投票规则、聚合实现和分叉生效条件 |
+| [聚合](https://pq.ethereum.org/briefs/eip8288/) · [LeanDA](https://pq.ethereum.org/briefs/eip8479/) · [leanVM](https://pq.ethereum.org/briefs/leanvm/) | 证明帧不等于递归聚合，数据可用性另有方案 | 核对外层验证器、公开输入和批次数据的恢复条件 |
+| [基金会公告](https://solana.com/news/solana-accelerates-post-quantum-roadmap-to-february-including-consensus) · [SIMD-0385](https://github.com/solana-foundation/solana-improvement-documents/blob/main/proposals/0385-transaction-v1.md) | 公告记录 Squads 主网应用与 v1，范围不延伸到原生 v2 | 查目标程序、金库配置和部署版本 |
+| [0742](https://github.com/solana-foundation/solana-improvement-documents/blob/main/proposals/0742-increase-txv1-size-limit.md) · [0759](https://github.com/solana-foundation/solana-improvement-documents/blob/main/proposals/0759-typed-transaction-signers.md) · [合入记录](https://github.com/solana-foundation/solana-improvement-documents/pull/759) · [升级说明](https://solana.com/upgrades/post-quantum-transaction-signing) · [Edgenet](https://edgenet.solana.com/) | 所读提案文本为 Draft 和 Idea。v2 存在专用集群，主网日期是目标 | 按集群检查版本、尺寸限制、费用、交易标识和索引器支持 |
+| [评审页](https://github.com/solana-foundation/solana-improvement-documents/pull/772) · [固定提交](https://raw.githubusercontent.com/AshwinSekar/solana-improvement-documents/b2008b0bed42c6287f2eb4270df25211b48d83f1/proposals/0772-post-quantum-consensus-safety.md) | SIMD-0772 草案，实验采用 b2008b0 的三片投票和两期规则 | 复核最终文稿、门控时点、来源身份与连续证明 |
+| [VAA](https://docs.wormhole.com/protocol/infrastructure/vaas/) · [Guardians](https://docs.wormhole.com/protocol/infrastructure/guardians/) | 现有见证消息设计，用于说明源链最终性与事件索引 | 复核源链一致性级别、消息验证合约和名册有效期 |
+| [报价](https://docs.chain.link/data-feeds/overview) · [数据接口](https://docs.chain.link/data-feeds/api-reference) · [排序器](https://docs.chain.link/data-feeds/l2-sequencer-feeds) | 现有产品接口，用于区分时效、精度与可用性 | 核查各网络的代理地址、资产方向、心跳和恢复等待期 |
+
+### 容易随时间失效的假设
+
+- 规范站和开发仓库的默认分支可能变化。本批不把提案编号、合入状态、客户端实现和主网激活视为同一件事。SIMD-0772 特别保留针对本次实验的不可变提交链接。
+- 第 16 章的大签名见证是预期失败样本。第 17 章使用自定义双签容器。第 18 章固定消息的零资源掩码只用于布局核算。第 19 章的名册和历史由测试程序给出。第 20 章的证明没有包含 ML-DSA 验签。第 21 章的付款、见证和报价全部使用自定义类型。
+- 下次更新时应当保留本次日期和实验记录，新增一份按目标软件版本、网络和激活区块区分的验证记录。只更新路线图日期不足以证明功能已经交付。
+
 ## 实验附件与参考资料
+
+[下载第 16—21 章实验包](/files/pqc-advanced/pqc-advanced-labs-16-21.zip)。先读 `labs3/README.md`，用 Go 运行六项本地测试，其中两项还需要 Node.js 交叉验证。
 
 [下载第 08—15 章实验包](/files/pqc-advanced/pqc-advanced-labs-08-15.zip)，从 `labs2/README.md` 开始。Go、Python、C 和研究原型的运行条件各自列明。
 
