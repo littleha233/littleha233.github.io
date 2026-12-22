@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 808" width="720" height="808" role="img" aria-labelledby="title desc">
+<title id="title">两项验证必须指向同一个批次</title><desc id="desc">固定公开输入，左侧验证计算关系，右侧验证外部批准。改动外部签名不改变电路命题。</desc>
+<style>
+text{font-family:"Noto Sans CJK SC","PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+.bg{fill:#f1f5f7}.ink{fill:#102d41}.muted{fill:#415f70}.card{fill:#ffffff}.teal{fill:#006c64}.blue{fill:#355cad}.amber{fill:#a0481c}.lite{fill:#d7eee9}.ice{fill:#e0e8fc}.warn{fill:#ffead9}.ln{stroke:#668695}.sep{fill:#c1d1d7}
+@media(prefers-color-scheme:dark){.bg{fill:#0f1b29}.ink{fill:#eff8ff}.muted{fill:#bbd0da}.card{fill:#1c2f41}.teal{fill:#72dfcd}.blue{fill:#9dbaff}.amber{fill:#ffc198}.lite{fill:#143e42}.ice{fill:#243a60}.warn{fill:#4a3028}.ln{stroke:#96bcc6}.sep{fill:#415a73}}
+</style>
+<rect x="0" y="0" width="720" height="808" rx="22" class="bg"/>
+<rect x="34" y="31" width="8" height="22" rx="2" class="teal"/>
+<text x="55" y="51" class="teal" font-size="20" font-weight="700" text-anchor="start">PQC  /  20     PROOFS    /    PUBLIC INPUTS</text>
+<text x="32" y="105" class="ink" font-size="34" font-weight="750" text-anchor="start">两项验证必须指向同一个批次</text>
+<rect x="32" y="135" width="656" height="101" rx="14" class="card"/>
+<rect x="32" y="149" width="7" height="73" rx="3" class="blue"/>
+<text x="360" y="176" class="blue" font-size="27" font-weight="700" text-anchor="middle">公开输入  ·  同一份规范编码</text>
+<text x="360" y="213" class="ink" font-size="22" font-weight="500" text-anchor="middle">时期 7，序号 41，总额 30，承诺值 r</text>
+<path class="ln" d="M360 236 L360 250" fill="none" stroke-width="2.8" />
+<path class="ln" d="M190 250 L530 250" fill="none" stroke-width="2.8" />
+<path class="ln" d="M190 250 L190 275" fill="none" stroke-width="2.8" />
+<path class="ln" d="M182 266 L190 275 l8 -9" stroke-width="3" fill="none"/>
+<path class="ln" d="M530 250 L530 275" fill="none" stroke-width="2.8" />
+<path class="ln" d="M522 266 L530 275 l8 -9" stroke-width="3" fill="none"/>
+<rect x="32" y="279" width="318" height="124" rx="14" class="ice"/>
+<text x="191" y="313" class="blue" font-size="22" font-weight="750" text-anchor="middle">电路内</text>
+<text x="191" y="351" class="ink" font-size="26" font-weight="700" text-anchor="middle">12 ＋ 18 ＝ 30</text>
+<text x="191" y="384" class="muted" font-size="21" font-weight="500" text-anchor="middle">另约束范围与哈希</text>
+<rect x="370" y="279" width="318" height="124" rx="14" class="lite"/>
+<text x="529" y="313" class="teal" font-size="22" font-weight="750" text-anchor="middle">电路外</text>
+<text x="529" y="351" class="ink" font-size="26" font-weight="700" text-anchor="middle">ML-DSA-44</text>
+<text x="529" y="384" class="muted" font-size="21" font-weight="500" text-anchor="middle">对 48 字节消息批准</text>
+<path class="ln" d="M190 403 L190 438" fill="none" stroke-width="2.8" />
+<path class="ln" d="M182 429 L190 438 l8 -9" stroke-width="3" fill="none"/>
+<path class="ln" d="M530 403 L530 438" fill="none" stroke-width="2.8" />
+<path class="ln" d="M522 429 L530 438 l8 -9" stroke-width="3" fill="none"/>
+<rect x="32" y="442" width="318" height="124" rx="14" class="lite"/>
+<text x="191" y="476" class="teal" font-size="22" font-weight="750" text-anchor="middle">只改外部签名后</text>
+<text x="191" y="514" class="ink" font-size="26" font-weight="700" text-anchor="middle">证明仍然有效</text>
+<text x="191" y="547" class="muted" font-size="21" font-weight="500" text-anchor="middle">电路不读取外部签名</text>
+<rect x="370" y="442" width="318" height="124" rx="14" class="warn"/>
+<text x="529" y="476" class="amber" font-size="22" font-weight="750" text-anchor="middle">只改外部签名后</text>
+<text x="529" y="514" class="ink" font-size="26" font-weight="700" text-anchor="middle">授权验证失败</text>
+<text x="529" y="547" class="muted" font-size="21" font-weight="500" text-anchor="middle">同一公钥与公开输入</text>
+<path class="ln" d="M190 566 L190 580" fill="none" stroke-width="2.8" />
+<path class="ln" d="M530 566 L530 580" fill="none" stroke-width="2.8" />
+<path class="ln" d="M190 580 L530 580" fill="none" stroke-width="2.8" />
+<path class="ln" d="M360 580 L360 598" fill="none" stroke-width="2.8" />
+<path class="ln" d="M352 589 L360 598 l8 -9" stroke-width="3" fill="none"/>
+<rect x="32" y="602" width="656" height="101" rx="14" class="card"/>
+<rect x="32" y="616" width="7" height="73" rx="3" class="amber"/>
+<text x="360" y="643" class="amber" font-size="27" font-weight="700" text-anchor="middle">最终入口应拒绝</text>
+<text x="360" y="680" class="ink" font-size="22" font-weight="500" text-anchor="middle">需要两项都通过，还须检查序号未消费</text>
+<rect x="32" y="721" width="656" height="59" rx="10" class="warn"/>
+<text x="360" y="760" class="amber" font-size="23" font-weight="700" text-anchor="middle">本例使用传统 Groth16，仅展示约束边界</text>
+</svg>

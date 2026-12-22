@@ -1,7 +1,7 @@
 ---
 title: "后量子密码学进阶 15｜后量子冷钱包与离线签名系统"
 date: 2026-12-21 12:00:00
-updated: 2026-12-21 12:00:00
+updated: 2026-12-22 12:00:00
 slug: "pqc-advanced-15-offline-signing"
 description: "让 213 字节请求和九帧签名回执经过真实图像编解码，分别检查分片、意图和一次性执行。"
 categories: ["密码学与安全"]
@@ -296,4 +296,4 @@ BIP 174 定义 PSBT，让未签名交易及各输入所需资料在创建者、�
 
 ---
 
-[上一篇 · 14 Luna HSM、PKCS#11 与后量子密码集成](/posts/pqc-advanced-14-luna-pkcs11/) · [返回总目录](/posts/pqc-advanced-guide/) · [下一篇 · 16 Bitcoin 后量子地址与资产迁移方案（规划，见第三部分）](/posts/pqc-advanced-guide/#第三部分-公链与区块链应用)
+[上一篇 · 14 Luna HSM、PKCS#11 与后量子密码集成](/posts/pqc-advanced-14-luna-pkcs11/) · [返回总目录](/posts/pqc-advanced-guide/) · [下一篇 · 16 Bitcoin 后量子地址与资产迁移方案](/posts/pqc-advanced-16-bitcoin/)

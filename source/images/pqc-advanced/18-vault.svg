@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 784" width="720" height="784" role="img" aria-labelledby="title desc">
+<title id="title">金库批准与交易提交分开核对</title><desc id="desc">以程序金库为例，批准和提交可以由不同主体完成，金库程序按条件为 PDA 调用下游程序。</desc>
+<style>
+text{font-family:"Noto Sans CJK SC","PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+.bg{fill:#f1f5f7}.ink{fill:#102d41}.muted{fill:#415f70}.card{fill:#ffffff}.teal{fill:#006c64}.blue{fill:#355cad}.amber{fill:#a0481c}.lite{fill:#d7eee9}.ice{fill:#e0e8fc}.warn{fill:#ffead9}.ln{stroke:#668695}.sep{fill:#c1d1d7}
+@media(prefers-color-scheme:dark){.bg{fill:#0f1b29}.ink{fill:#eff8ff}.muted{fill:#bbd0da}.card{fill:#1c2f41}.teal{fill:#72dfcd}.blue{fill:#9dbaff}.amber{fill:#ffc198}.lite{fill:#143e42}.ice{fill:#243a60}.warn{fill:#4a3028}.ln{stroke:#96bcc6}.sep{fill:#415a73}}
+</style>
+<rect x="0" y="0" width="720" height="784" rx="22" class="bg"/>
+<rect x="34" y="31" width="8" height="22" rx="2" class="teal"/>
+<text x="55" y="51" class="teal" font-size="20" font-weight="700" text-anchor="start">PQC  /  18     SOLANA    /    VAULT</text>
+<text x="32" y="105" class="ink" font-size="34" font-weight="750" text-anchor="start">金库批准与交易提交分开核对</text>
+<rect x="32" y="140" width="318" height="124" rx="14" class="lite"/>
+<text x="191" y="174" class="teal" font-size="22" font-weight="750" text-anchor="middle">成员 A、B</text>
+<text x="191" y="212" class="ink" font-size="26" font-weight="700" text-anchor="middle">批准提案</text>
+<text x="191" y="245" class="muted" font-size="21" font-weight="500" text-anchor="middle">核对动作和成员版本</text>
+<rect x="370" y="140" width="318" height="124" rx="14" class="ice"/>
+<text x="529" y="174" class="blue" font-size="22" font-weight="750" text-anchor="middle">提交者 X</text>
+<text x="529" y="212" class="ink" font-size="26" font-weight="700" text-anchor="middle">组装并付费</text>
+<text x="529" y="245" class="muted" font-size="21" font-weight="500" text-anchor="middle">签署外层交易</text>
+<path class="ln" d="M190 264 L190 278" fill="none" stroke-width="2.8" />
+<path class="ln" d="M530 264 L530 278" fill="none" stroke-width="2.8" />
+<path class="ln" d="M190 278 L530 278" fill="none" stroke-width="2.8" />
+<path class="ln" d="M360 278 L360 299" fill="none" stroke-width="2.8" />
+<path class="ln" d="M352 290 L360 299 l8 -9" stroke-width="3" fill="none"/>
+<rect x="32" y="303" width="656" height="101" rx="14" class="card"/>
+<rect x="32" y="317" width="7" height="73" rx="3" class="blue"/>
+<text x="360" y="344" class="blue" font-size="27" font-weight="700" text-anchor="middle">金库程序  ·  检查执行条件</text>
+<text x="360" y="381" class="ink" font-size="22" font-weight="500" text-anchor="middle">提案有效、门槛满足、未执行、目标指令匹配</text>
+<path class="ln" d="M360 404 L360 439" fill="none" stroke-width="2.8" />
+<path class="ln" d="M352 430 L360 439 l8 -9" stroke-width="3" fill="none"/>
+<rect x="32" y="443" width="656" height="101" rx="14" class="card"/>
+<rect x="32" y="457" width="7" height="73" rx="3" class="teal"/>
+<text x="360" y="484" class="teal" font-size="27" font-weight="700" text-anchor="middle">金库 PDA  ·  跨程序调用</text>
+<text x="360" y="521" class="ink" font-size="22" font-weight="500" text-anchor="middle">程序使用规范种子与 invoke_signed</text>
+<path class="ln" d="M360 544 L360 579" fill="none" stroke-width="2.8" />
+<path class="ln" d="M352 570 L360 579 l8 -9" stroke-width="3" fill="none"/>
+<rect x="32" y="583" width="656" height="101" rx="14" class="card"/>
+<rect x="32" y="597" width="7" height="73" rx="3" class="blue"/>
+<text x="360" y="624" class="blue" font-size="27" font-weight="700" text-anchor="middle">目标程序  ·  实际资产变更</text>
+<text x="360" y="661" class="ink" font-size="22" font-weight="500" text-anchor="middle">检查资产、账户权限与余额变化</text>
+<rect x="32" y="697" width="656" height="59" rx="10" class="warn"/>
+<text x="360" y="736" class="amber" font-size="23" font-weight="700" text-anchor="middle">外部审批、原生签名、PDA 权限分别验收</text>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 802" width="720" height="802" role="img" aria-labelledby="title desc">
+<title id="title">迁移任务从每个输出开始</title><desc id="desc">四笔样本输出中，A 已占用，B 与 A 复用，C 需复核两条路径，D 缺脚本材料。</desc>
+<style>
+text{font-family:"Noto Sans CJK SC","PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+.bg{fill:#f1f5f7}.ink{fill:#102d41}.muted{fill:#415f70}.card{fill:#ffffff}.teal{fill:#006c64}.blue{fill:#355cad}.amber{fill:#a0481c}.lite{fill:#d7eee9}.ice{fill:#e0e8fc}.warn{fill:#ffead9}.ln{stroke:#668695}.sep{fill:#c1d1d7}
+@media(prefers-color-scheme:dark){.bg{fill:#0f1b29}.ink{fill:#eff8ff}.muted{fill:#bbd0da}.card{fill:#1c2f41}.teal{fill:#72dfcd}.blue{fill:#9dbaff}.amber{fill:#ffc198}.lite{fill:#143e42}.ice{fill:#243a60}.warn{fill:#4a3028}.ln{stroke:#96bcc6}.sep{fill:#415a73}}
+</style>
+<rect x="0" y="0" width="720" height="802" rx="22" class="bg"/>
+<rect x="34" y="31" width="8" height="22" rx="2" class="teal"/>
+<text x="55" y="51" class="teal" font-size="20" font-weight="700" text-anchor="start">PQC  /  16     BITCOIN    /    UTXO</text>
+<text x="32" y="105" class="ink" font-size="34" font-weight="750" text-anchor="start">迁移任务从每个输出开始</text>
+<rect x="32" y="135" width="656" height="101" rx="14" class="card"/>
+<rect x="32" y="149" width="7" height="73" rx="3" class="blue"/>
+<text x="360" y="176" class="blue" font-size="27" font-weight="700" text-anchor="middle">盘点键  ·  网络、交易标识、输出序号</text>
+<text x="360" y="213" class="ink" font-size="22" font-weight="500" text-anchor="middle">在同一区块快照核对链上状态与未广播订单</text>
+<rect x="32" y="249" width="656" height="102" rx="14" class="card"/>
+<rect x="46" y="263" width="76" height="74" rx="12" class="warn"/>
+<text x="84" y="309" class="amber" font-size="26" font-weight="750" text-anchor="middle">A</text>
+<text x="143" y="290" class="ink" font-size="26" font-weight="700" text-anchor="start">2.10 BTC   ·   P2WPKH</text>
+<text x="143" y="326" class="muted" font-size="22" font-weight="500" text-anchor="start">提款已预留，迁移任务不能再选入</text>
+<rect x="32" y="363" width="656" height="102" rx="14" class="card"/>
+<rect x="46" y="377" width="76" height="74" rx="12" class="ice"/>
+<text x="84" y="423" class="blue" font-size="26" font-weight="750" text-anchor="middle">B</text>
+<text x="143" y="404" class="ink" font-size="26" font-weight="700" text-anchor="start">0.35 BTC   ·   与 A 复用目标</text>
+<text x="143" y="440" class="muted" font-size="22" font-weight="500" text-anchor="start">跟踪 A 花费后公钥披露的影响</text>
+<rect x="32" y="477" width="656" height="102" rx="14" class="card"/>
+<rect x="46" y="491" width="76" height="74" rx="12" class="lite"/>
+<text x="84" y="537" class="teal" font-size="26" font-weight="750" text-anchor="middle">C</text>
+<text x="143" y="518" class="ink" font-size="26" font-weight="700" text-anchor="start">4.20 BTC   ·   P2TR</text>
+<text x="143" y="554" class="muted" font-size="22" font-weight="500" text-anchor="start">分别核验密钥路径和延时恢复脚本</text>
+<rect x="32" y="591" width="656" height="102" rx="14" class="card"/>
+<rect x="46" y="605" width="76" height="74" rx="12" class="warn"/>
+<text x="84" y="651" class="amber" font-size="26" font-weight="750" text-anchor="middle">D</text>
+<text x="143" y="632" class="ink" font-size="26" font-weight="700" text-anchor="start">0.05 BTC   ·   P2WSH</text>
+<text x="143" y="668" class="muted" font-size="22" font-weight="500" text-anchor="start">缺少完整脚本，先补齐恢复材料</text>
+<rect x="32" y="715" width="656" height="59" rx="10" class="lite"/>
+<text x="360" y="754" class="teal" font-size="23" font-weight="700" text-anchor="middle">逐项核对找零、确认与旧地址迟到入金</text>
+</svg>
