@@ -1,9 +1,9 @@
 ---
 title: "后量子密码学进阶与钱包工程实战"
 date: 2026-12-21 00:24:00
-updated: 2026-12-22 12:00:00
+updated: 2026-12-24 00:19:00
 slug: "pqc-advanced-guide"
-description: "从参数与互操作实验出发，沿密钥生命周期、链上授权和企业迁移规划 27 章学习路线。"
+description: "从参数与互操作实验出发，用 27 章串联密钥管理、链上授权和企业迁移，附四组实验与迁移模板。"
 categories: ["密码学与安全"]
 tags: ["后量子密码学", "后量子密码学进阶", "钱包工程", "密码敏捷性"]
 pqc_advanced_order: 0
@@ -11,7 +11,7 @@ pqc_advanced_order: 0
 
 把钱包签名换成一种新算法，需要改多少地方？只盯着签名服务，很容易先改一个函数，再把数据库里的签名字段扩到几千字节。第一次在离线设备上恢复密钥，才发现两个库给“私钥”的定义不同。第一次提交智能账户交易，又会遇到另一个问题，程序能验证新的审批，网络仍可能要求原有的交易签名。
 
-这套手册沿着一笔数字资产操作的生命周期展开。**先搞清楚算法交付了哪些字节，再追踪谁有权使用密钥、谁最终接受授权，以及旧路径如何真正失效。** 四个部分共规划 27 章。前三部分 01—21 已收录完整文章与实验，第四部分 22—27 保留学习目标。
+这套手册沿着一笔数字资产操作的生命周期展开。**先搞清楚算法交付了哪些字节，再追踪谁有权使用密钥、谁最终接受授权，以及旧路径如何真正失效。** 全系列四部分共 27 章，各章都附有实验或配套案例。
 
 ![四部分学习路线与各自的验证目标。](/images/pqc-advanced/00-reading-path.svg)
 
@@ -82,16 +82,18 @@ pqc_advanced_order: 0
 
 ### 第四部分-企业级工程实践
 
-后续规划，标题与学习目标供选读。
+[查看企业工程状态核对表](#企业工程状态核对表) · 2026 年 12 月 22 日
+
+把前面得到的验签能力带到证书、传输、固件和真实的迁移决策中。
 
 | 序号 | 章节 | 本章目标 |
 |---|---|---|
-| 22 | 后量子 PKI、X.509 与数字证书体系 | 从算法标识与公钥容器开始，演练根和中间证书的分期切换。 |
-| 23 | 后量子 TLS、SSH、VPN 与服务间通信 | 拆分密钥建立、服务器身份和客户端认证，验证实际协商结果。 |
-| 24 | 后量子代码签名、固件签名与安全启动 | 把签发权限、引导链、固件防回退与换根放到同一流程审查。 |
-| 25 | Go、Java、Rust、OpenSSL 后量子密码开发实践 | 用同一份消息、参数、容器和失败语义建立跨语言接口矩阵。 |
-| 26 | 后量子密码测试向量、互操作与合规验证 | 区分已知答案、跨实现互验、负向回归和模块验证，形成审计证据。 |
-| 27 | 企业级密码敏捷性与后量子迁移实施方案 | 将密码资产清单、责任人、灰度门槛、回滚限制与旧根退出整合为实施计划。 |
+| 22 | [后量子 PKI、X.509 与数字证书体系](/posts/pqc-advanced-22-pki-x509/) | 从一条三层证书链分清主体与签发者的算法，复验名称、用途、路径和换根顺序。 |
+| 23 | [后量子 TLS、SSH、VPN 与服务间通信](/posts/pqc-advanced-23-secure-transport/) | 用三组双向 TLS 和两组 SSH 拆分协商与认证开销，再设计 IPsec 联调。 |
+| 24 | [后量子代码签名、固件签名与安全启动](/posts/pqc-advanced-24-secure-boot/) | 从发布清单到试启动，验证双签、镜像完整性、失败恢复与信任根更替。 |
+| 25 | [Go、Java、Rust、OpenSSL 后量子密码开发实践](/posts/pqc-advanced-25-developer-toolchains/) | 固定十七字节消息与公钥容器，跑通四端 ML-DSA-44 的十六组双向判定。 |
+| 26 | [后量子密码测试向量、互操作与合规验证](/posts/pqc-advanced-26-conformance/) | 复核四十五条公开验签样本，区分回归、互操作、算法验证与模块验证。 |
+| 27 | [企业级密码敏捷性与后量子迁移实施方案](/posts/pqc-advanced-27-enterprise-migration/) | 沿一笔在途订单推进双签切换，处理重签、并发消费、灾备恢复和旧权限退出。 |
 
 ## 第一部分的动手顺序
 
@@ -118,7 +120,7 @@ go test -count=1 -v .
 
 截至 2026 年 12 月 20 日，FIPS 203、204、205 已正式发布。Falcon 已入选，FN-DSA 的 FIPS 206 仍在制定。HQC 已入选，第一部分对照的是项目规范 v5.1。对于有状态签名，RFC 描述的算法与 SP 800-208 的运行要求要分开阅读。一个实现通过自测，也不等于取得正式模块验证。
 
-多算法地址、后量子 HD 钱包和门限签名应逐项核对规范、公开实现和部署证据。评估公链功能时，同样要保留提案版本、执行环境与生效范围。目录中的后续题目是研究问题，不能据此推断某项标准、产品或主网能力已经可用。
+多算法地址、后量子 HD 钱包和门限签名应逐项核对规范、公开实现和部署证据。评估公链功能时，同样要保留提案版本、执行环境与生效范围。阅读时区分标准发布、软件支持、隔离实验和生产启用。
 
 学完第一部分，可以用一道综合题自检。给定两名审批人、一台可以恢复的离线设备和一条有长度上限的回传链路，写出要保留的密钥材料、验证者实际检查的字节、最坏情况下的回执预算和系统必须停签的条件。四项都能给出可验证的依据，才适合继续讨论钱包架构。
 
@@ -137,6 +139,12 @@ go test -count=1 -v .
 | 多链交易构建 | 10、15、16—18 | 收款身份、签名对象、单位、手续费和找零验收表 |
 | 结算与风险 | 19、20、21 | 区块、证明、数据恢复和跨链消费的证据链 |
 | 签名基础设施 | 11、13、14、19、21 | 密钥轮换时在途订单、历史名册与防回退演练 |
+
+## 第四部分的联合演练
+
+选一台虚构的离线签名设备，假设它上次开机时只有旧根。先用 22、23 回答谁有权把更新送进来、当前握手实际保护了哪一段。接着读 24，在试启动时中断更新，核对还能启动哪个镜像。读 25、26，把同一份消息交给四种实现，用一条公开向量确认上下文没有在语言边界丢失。
+
+最后用 27 的三份模板完成一次桌面演练。假设新策略已经启用，旧离线机交回一份审批，备用站却只有昨天的订单快照。请分别列出可以复用的证据、必须重新取得的授权和不能重复执行的业务结果。至此再回到 08 的架构图，逐条标出执行这些判断的组件。
 
 ## 公链迁移状态核对表
 
@@ -163,7 +171,30 @@ go test -count=1 -v .
 - 第 16 章的大签名见证是预期失败样本。第 17 章使用自定义双签容器。第 18 章固定消息的零资源掩码只用于布局核算。第 19 章的名册和历史由测试程序给出。第 20 章的证明没有包含 ML-DSA 验签。第 21 章的付款、见证和报价全部使用自定义类型。
 - 下次更新时应当保留本次日期和实验记录，新增一份按目标软件版本、网络和激活区块区分的验证记录。只更新路线图日期不足以证明功能已经交付。
 
+## 企业工程状态核对表
+
+本表按 2026 年 12 月 22 日的资料区分协议状态和测试证据。使用时补上本单位的系统版本、责任人、证据和下次复核时间。草案入口随发布进度更新，复查时应先比对正文所读的版本。
+
+| 用途与依据 | 可以确认 | 尚须独立确认 |
+|---|---|---|
+| [RFC 9881 · X.509 与 ML-DSA](https://www.rfc-editor.org/rfc/rfc9881.html)、[RFC 9909 · X.509 与 SLH-DSA](https://www.rfc-editor.org/rfc/rfc9909.html)、[RFC 9935 · X.509 与 ML-KEM](https://www.rfc-editor.org/rfc/rfc9935.html) | 已有 X.509 算法标识及编码规则 | 终端解析、链选择、用途与吊销。实验只签发 ML-DSA 体系的后量子证书 |
+| [RFC 10073 · Composite ML-DSA](https://www.rfc-editor.org/rfc/rfc10073.html)、[RFC 10082 · Composite ML-DSA in CMS](https://www.rfc-editor.org/rfc/rfc10082.html) | X.509 和 CMS 的指定复合方案已有 RFC | 固件实验使用自定义两份签名，没有实现复合算法容器 |
+| [RFC 9846 · TLS 1.3](https://www.rfc-editor.org/rfc/rfc9846.html)、[RFC 10024 · TLS 1.3 混合密钥协商](https://www.rfc-editor.org/rfc/rfc10024.html) | TLS 协议和混合交换已有 RFC，本地验证了一组混合交换 | 生产恢复模式、硬件卸载、代理分段和旧客户端 |
+| [IETF · Use of ML-DSA in TLS 1.3](https://datatracker.ietf.org/doc/draft-ietf-tls-mldsa/) | 核对版本 06，Internet-Draft。本地 Go 双端完成 ML-DSA 身份认证 | 与目标网关及其他实现的互通，最终发布状态 |
+| [RFC 10042 · SSH 混合密钥交换](https://www.rfc-editor.org/rfc/rfc10042.html)、[SSH Support of ML-DSA](https://datatracker.ietf.org/doc/draft-sfluhrer-ssh-mldsa/) | 混合交换已有 RFC。身份算法参照个人草案 08，实测为 Go 双端 | 目标 OpenSSH 主机、用户凭据、跳板机和令牌 |
+| [RFC 9370 · Multiple Key Exchanges in IKEv2](https://www.rfc-editor.org/rfc/rfc9370.html)、[IETF · ML-KEM in IKEv2](https://datatracker.ietf.org/doc/draft-ietf-ipsecme-ikev2-mlkem/) | 多次交换框架已有 RFC，ML-KEM 具体接入查第 09 版文稿 | 需要实搭 IPsec，验证初建、重协商、分片与切换 |
+| [NIST SP 800-193](https://csrc.nist.gov/pubs/sp/800/193/final)、[RFC 9124 · Manifest Information Model](https://www.rfc-editor.org/rfc/rfc9124.html)、[The Update Framework · Specification](https://theupdateframework.github.io/specification/latest/) | 平台韧性指南、清单信息模型与项目规范 | 设备信任根、计数存储、恢复介质和断电测试 |
+| [FIPS 204 · ML-DSA](https://csrc.nist.gov/pubs/fips/204/final)、[NIST · ACVP-Server](https://github.com/usnistgov/ACVP-Server) | 正式算法标准和公开测试数据。45 例 external pure 验签回归 | 全部模式、认证申请、当前实现及操作环境范围 |
+| [NIST · CAVP](https://csrc.nist.gov/projects/cryptographic-algorithm-validation-program)、[NIST CMVP · Validated Modules](https://csrc.nist.gov/projects/cryptographic-module-validation-program/validated-modules/search) | 算法与模块验证各有依据 | 逐项比对证书、状态、安全策略、运行环境和批准服务 |
+| [NIST IR 8547 · Final](https://csrc.nist.gov/pubs/ir/8547/final)、[UK NCSC · PQC Migration Timelines](https://www.ncsc.gov.uk/guidance/pqc-migration-timelines) | 正式过渡报告与英国指导节点 | 适用辖区、组织义务、客户承诺和业务特定截止日 |
+
+### 一条可以复用的验收记录
+
+先固定用途、双方实现和输入，再记录实际协商或验签判定。最后补上该结果无法推出的结论。[第四批实验包](/files/pqc-advanced/pqc-advanced-labs-22-27.zip)的 `labs4/templates/` 目录提供密码资产清单（`inventory.csv`）、切换演练检查表（`cutover.md`）和验证证据记录表（`evidence.csv`）。测试密钥与公开样本只用于功能验证。
+
 ## 实验附件与参考资料
+
+[下载第 22—27 章实验包](/files/pqc-advanced/pqc-advanced-labs-22-27.zip)。`labs4/README.md` 提供双向认证、固件、四端互验、公开向量与切换测试的运行方法，另附盘点与验收模板。
 
 [下载第 16—21 章实验包](/files/pqc-advanced/pqc-advanced-labs-16-21.zip)。先读 `labs3/README.md`，用 Go 运行六项本地测试，其中两项还需要 Node.js 交叉验证。
 

@@ -1,7 +1,7 @@
 ---
 title: "后量子密码学进阶 21｜跨链桥、预言机及多链托管的抗量子迁移"
 date: 2026-12-22 12:00:00
-updated: 2026-12-22 12:00:00
+updated: 2026-12-24 00:19:00
 slug: "pqc-advanced-21-bridges-oracles"
 description: "把锁仓事件、见证轮换、报价精度和目标链履约串成一次可复查的并发实验。"
 categories: ["密码学与安全"]
@@ -272,4 +272,4 @@ $$
 
 ---
 
-[上一篇 · 20 后量子密码与零知识证明、区块链扩容](/posts/pqc-advanced-20-zk-scaling/) · [返回总目录](/posts/pqc-advanced-guide/) · [下一篇 · 22 后量子 PKI、X.509 与数字证书体系（规划，见第四部分）](/posts/pqc-advanced-guide/#第四部分-企业级工程实践)
+[上一篇 · 20 后量子密码与零知识证明、区块链扩容](/posts/pqc-advanced-20-zk-scaling/) · [返回总目录](/posts/pqc-advanced-guide/) · [下一篇 · 22 后量子 PKI、X.509 与数字证书体系](/posts/pqc-advanced-22-pki-x509/)

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 605" width="720" height="605" role="img" aria-labelledby="title desc"><title id="title">服务器给路径，客户端选锚点</title><desc id="desc">假设终端支持相应算法且两条独立路径各自有效，比较三类信任池。</desc><style>
+text{font-family:"Noto Sans CJK SC","PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+.bg{fill:#f1f5f7}.ink{fill:#102d41}.muted{fill:#415f70}.card{fill:#ffffff}.teal{fill:#006c64}.blue{fill:#355cad}.amber{fill:#a0481c}.lite{fill:#d7eee9}.ice{fill:#e0e8fc}.warn{fill:#ffead9}.ln{stroke:#668695}.sep{fill:#c1d1d7}
+@media(prefers-color-scheme:dark){.bg{fill:#0f1b29}.ink{fill:#eff8ff}.muted{fill:#bbd0da}.card{fill:#1c2f41}.teal{fill:#72dfcd}.blue{fill:#9dbaff}.amber{fill:#ffc198}.lite{fill:#143e42}.ice{fill:#243a60}.warn{fill:#4a3028}.ln{stroke:#96bcc6}.sep{fill:#415a73}}
+</style>
+<rect x="0" y="0" width="720" height="605" class="bg" rx="18"/>
+<rect x="34" y="30" width="8" height="22" class="teal" rx="2"/>
+<text x="55" y="50" font-size="20" class="teal" font-weight="700" text-anchor="start">PQC  /  22     TRUST  /  ROLLOVER</text>
+<text x="32" y="103" font-size="34" class="ink" font-weight="750" text-anchor="start">服务器给路径，客户端选锚点</text>
+<text x="142" y="171" font-size="24" class="muted" font-weight="650" text-anchor="middle">终端信任池</text>
+<text x="360" y="171" font-size="24" class="muted" font-weight="650" text-anchor="middle">只给 R0 路径</text>
+<text x="578" y="171" font-size="24" class="muted" font-weight="650" text-anchor="middle">只给 R1 路径</text>
+<rect x="32" y="198" width="214" height="83" class="card" rx="12"/>
+<text x="139" y="249" font-size="26" class="ink" font-weight="700" text-anchor="middle">仅 R0</text>
+<rect x="255" y="198" width="212" height="83" class="lite" rx="12"/>
+<text x="361" y="249" font-size="26" class="teal" font-weight="700" text-anchor="middle">可建链</text>
+<rect x="475" y="198" width="212" height="83" class="warn" rx="12"/>
+<text x="581" y="249" font-size="26" class="amber" font-weight="700" text-anchor="middle">缺锚点</text>
+<rect x="32" y="294" width="214" height="83" class="card" rx="12"/>
+<text x="139" y="345" font-size="26" class="ink" font-weight="700" text-anchor="middle">R0 与 R1</text>
+<rect x="255" y="294" width="212" height="83" class="lite" rx="12"/>
+<text x="361" y="345" font-size="26" class="teal" font-weight="700" text-anchor="middle">可建链</text>
+<rect x="475" y="294" width="212" height="83" class="lite" rx="12"/>
+<text x="581" y="345" font-size="26" class="teal" font-weight="700" text-anchor="middle">可建链</text>
+<rect x="32" y="390" width="214" height="83" class="card" rx="12"/>
+<text x="139" y="441" font-size="26" class="ink" font-weight="700" text-anchor="middle">仅 R1</text>
+<rect x="255" y="390" width="212" height="83" class="warn" rx="12"/>
+<text x="361" y="441" font-size="26" class="amber" font-weight="700" text-anchor="middle">缺锚点</text>
+<rect x="475" y="390" width="212" height="83" class="lite" rx="12"/>
+<text x="581" y="441" font-size="26" class="teal" font-weight="700" text-anchor="middle">可建链</text>
+<rect x="32" y="498" width="656" height="2" class="sep" rx="0"/>
+<text x="35" y="538" font-size="23" class="ink" font-weight="650" text-anchor="start">假设算法可用、名称和用途正确，路径相互独立。</text>
+<text x="35" y="575" font-size="22" class="muted" font-weight="520" text-anchor="start">双根期应单测新路径，记录实际选中的根。</text>
+</svg>
