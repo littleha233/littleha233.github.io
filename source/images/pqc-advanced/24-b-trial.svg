@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 725" width="720" height="725" role="img" aria-labelledby="title desc"><title id="title">试启动成功后才推进计数</title><desc id="desc">候选 41 失败回到已确认的 40，通过且确认后才推进到 41。</desc><style>
+text{font-family:"Noto Sans CJK SC","PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+.bg{fill:#f1f5f7}.ink{fill:#102d41}.muted{fill:#415f70}.card{fill:#ffffff}.teal{fill:#006c64}.blue{fill:#355cad}.amber{fill:#a0481c}.lite{fill:#d7eee9}.ice{fill:#e0e8fc}.warn{fill:#ffead9}.ln{stroke:#668695}.sep{fill:#c1d1d7}
+@media(prefers-color-scheme:dark){.bg{fill:#0f1b29}.ink{fill:#eff8ff}.muted{fill:#bbd0da}.card{fill:#1c2f41}.teal{fill:#72dfcd}.blue{fill:#9dbaff}.amber{fill:#ffc198}.lite{fill:#143e42}.ice{fill:#243a60}.warn{fill:#4a3028}.ln{stroke:#96bcc6}.sep{fill:#415a73}}
+</style>
+<rect x="0" y="0" width="720" height="725" class="bg" rx="18"/>
+<rect x="34" y="30" width="8" height="22" class="teal" rx="2"/>
+<text x="55" y="50" font-size="20" class="teal" font-weight="700" text-anchor="start">PQC  /  24     A / B   ·   MODEL</text>
+<text x="32" y="103" font-size="34" class="ink" font-weight="750" text-anchor="start">试启动成功后才推进计数</text>
+<rect x="111" y="138" width="498" height="95" class="ice" rx="12"/>
+<text x="360" y="174" font-size="26" class="blue" font-weight="720" text-anchor="middle">槽 A 已确认 40</text>
+<text x="360" y="210" font-size="21" class="ink" font-weight="550" text-anchor="middle">最低计数 40</text>
+<path d="M360,235 L360,270" class="ln" stroke-width="3" fill="none"/>
+<path d="M354,261 L360,270 L366,261" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="3" class="ln"/>
+<rect x="111" y="275" width="498" height="95" class="ice" rx="12"/>
+<text x="360" y="311" font-size="26" class="blue" font-weight="720" text-anchor="middle">核对候选 41 并试启动</text>
+<text x="360" y="347" font-size="21" class="ink" font-weight="550" text-anchor="middle">候选期间仍保留 40</text>
+<path d="M360 370 V404 H192 V417 M360 404 H528 V417" stroke-width="3" fill="none" class="ln"/>
+<path d="M192,414 L192,441" class="ln" stroke-width="3" fill="none"/>
+<path d="M186,432 L192,441 L198,432" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="3" class="ln"/>
+<path d="M528,414 L528,441" class="ln" stroke-width="3" fill="none"/>
+<path d="M522,432 L528,441 L534,432" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="3" class="ln"/>
+<rect x="32" y="447" width="320" height="110" class="warn" rx="12"/>
+<text x="192" y="483" font-size="26" class="amber" font-weight="720" text-anchor="middle">失败或摘要改变</text>
+<text x="192" y="519" font-size="21" class="ink" font-weight="550" text-anchor="middle">拒绝提交，仍为 40</text>
+<rect x="368" y="447" width="320" height="110" class="lite" rx="12"/>
+<text x="528" y="483" font-size="26" class="teal" font-weight="720" text-anchor="middle">通过并确认</text>
+<text x="528" y="519" font-size="21" class="ink" font-weight="550" text-anchor="middle">提交槽 B 与计数 41</text>
+<text x="360" y="596" font-size="22" class="muted" font-weight="570" text-anchor="middle">实物还需验证掉电恢复与防回退存储。</text>
+<rect x="32" y="618" width="656" height="2" class="sep" rx="0"/>
+<text x="35" y="658" font-size="23" class="ink" font-weight="650" text-anchor="start">正常重启允许重用已确认镜像。</text>
+<text x="35" y="695" font-size="22" class="muted" font-weight="520" text-anchor="start">实验的新安装要求安全计数严格递增。</text>
+</svg>
